@@ -1,0 +1,215 @@
+﻿message_id,message_text,label,language_group,scam_type,source_type,source_reference,variant_group_id
+EX-0001,"Unga insurance claim Rs.25,000 settle aayiduchu. Thogai 3 naatkalil unga account-la credit aagum. Endha fee-um illa.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L43
+EX-0002,"Panam petrukka indha QR code-ah scan pannitu ungal UPI PIN-ah enter panunga. Rs.25,000 udanae credit aagum: http://upd8-account.example/login",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0003,"Ungal UPI transaction Rs.12,500 fail aayiduchu. Panam debit aagirundhaa 3 working days-la thaanaagave thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L32
+EX-0004,HDFC Bank UPI service KYC illaadhadhaal niruththapadum. Ippove indha link-la update pannungaa: http://rewards-india.example/claim,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0005,"பணம் பெற இந்த QR குறியீட்டை ஸ்கேன் செய்து உங்கள் UPI PIN-ஐ உள்ளிடவும். ரூ.12,500 உடனே வரவு வைக்கப்படும்: http://bit-lnk.example/x7Kp",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0006,"Ungal refund Rs.12,500 successfully anuppapattuchu. Bank account-la 2 naatkalil credit aagum. Reference number 026859952.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L35
+EX-0007,Canara Bank: உங்கள் கோரிக்கையின்படி கார்டு எண் XX9021 தற்காலிகமாக முடக்கப்பட்டது. மீண்டும் செயல்படுத்த ஆப்-ல் உள்நுழையவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L36
+EX-0008,எச்சரிக்கை: பணம் பெற UPI PIN தேவையில்லை. PIN கேட்டால் அது மோசடி. யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L33
+EX-0009,"Ungal UPI payanpaattukku Rs.5,00,000 parisu! Petrukka ungal card CVV enter pannunga: http://bit-lnk.example/x7Kp",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0010,HDFC Bank: உங்கள் மொபைல் எண்ணைப் புதுப்பிக்க வேண்டுமெனில் ஆப்-ல் அல்லது கிளையில் செய்யலாம். OTP-ஐ யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L42
+EX-0011,"Ungal refund Rs.3,500 successfully anuppapattuchu. Bank account-la 2 naatkalil credit aagum. Reference number 291703423.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L35
+EX-0012,Ungal parcel innaiku varum. Delivery person-ku mattum OTP 000883 solunga. Vera yaarkittayum solla vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L45
+EX-0013,"உங்கள் திரும்பப் பெறுதல் ரூ.12,500 வெற்றிகரமாக அனுப்பப்பட்டது. வங்கிக் கணக்கில் 2 நாட்களில் வரவு வைக்கப்படும். குறிப்பு எண் 026859952.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L35
+EX-0014,"உங்கள் UPI பயன்பாட்டிற்கு ரூ.50,000 பரிசு! பெற உங்கள் கார்டு CVV உள்ளிடவும்: http://upd8-account.example/login",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0015,"பணம் பெற இந்த QR குறியீட்டை ஸ்கேன் செய்து உங்கள் UPI PIN-ஐ உள்ளிடவும். ரூ.7,800 உடனே வரவு வைக்கப்படும்: http://upd8-account.example/login",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0016,"Neenga UPI moolama Rs.3,500 petrirukkeenga. Anuppinavar kurippu: veetu vaadagai. Transaction number 609139099.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L31
+EX-0017,IOB UPI service KYC illaadhadhaal niruththapadum. Ippove indha link-la update panunga: http://rewards-india.example/claim,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0018,"Unga insurance claim Rs.2,000 settle aayiduchu. Thogai 3 naatkalil ungal account-la credit aagum. Endha fee-um illa.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L43
+EX-0019,"SBI UPI: Rs.12,500 request unga approval-kku kaathirukku. Neenga edhirpaarkalena reject pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L34
+EX-0020,"பணம் பெற இந்த QR குறியீட்டை ஸ்கேன் செய்து உங்கள் UPI PIN-ஐ உள்ளிடவும். ரூ.2,000 உடனே வரவு வைக்கப்படும்: http://secure-bank-login.example/a1",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0021,Canara Bank UPI service KYC illaadhadhaal niruththapadum. Ippove indha link-la update pannunga: http://rewards-india.example/claim,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0022,Engal kadai kulukkalil neenga vettri petraal kadaikku neril azhaikkapaduveenga. Parisukku endha fee-um illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L44
+EX-0023,"SBI UPI: ரூ.12,500 கோரிக்கை உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது. நீங்கள் எதிர்பார்க்கவில்லை என்றால் நிராகரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L34
+EX-0024,Indian Bank: உங்கள் மொபைல் எண்ணைப் புதுப்பிக்க வேண்டுமெனில் ஆப்-ல் அல்லது கிளையில் செய்யலாம். OTP-ஐ யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L42
+EX-0025,"Neenga UPI moolama Rs.7,800 petrirukkeenga. Anuppinavar kurippu: veetu vaadagai. Transaction number 830166131.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L31
+EX-0026,உங்கள் பார்சல் இன்று வரும். டெலிவரி நபருக்கு மட்டும் OTP 201462 சொல்லவும். வேறு யாரிடமும் சொல்ல வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L45
+EX-0027,Axis Bank: Ungal mobile number update panna vendumna app-la allathu branch-la seiyalaam. OTP-ai yaarkittayum share panna vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L42
+EX-0028,"HDFC Bank: ATM-la Rs.2,000 edukkapattuchu. Account XX5678. Idhu neenga illainaa udanae bank-ah anugunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L41
+EX-0029,"SBI: உங்கள் கடன் விண்ணப்பம் ரூ.3,00,000 பரிசீலனையில் உள்ளது. எந்த முன்கூட்டிய கட்டணமும் இல்லை. கிளையில் தொடர்பு கொள்ளவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L39
+EX-0030,Axis Bank: உங்கள் மொபைல் எண்ணைப் புதுப்பிக்க வேண்டுமெனில் ஆப்-ல் அல்லது கிளையில் செய்யலாம். OTP-ஐ யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L42
+EX-0031,"UPI moolama current bill Rs.3,500 pay aayiduchu. Receipt number 678008374. Adutha bill thedhi 12-Dec.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L46
+EX-0032,ICICI Bank: உங்கள் மாதாந்திர கணக்கு அறிக்கை தயாராக உள்ளது. ஆப்-ல் அல்லது கிளையில் பார்க்கலாம். இணைப்பைத் திறக்க தேவையில்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L40
+EX-0033,HDFC Bank: உங்கள் KYC புதுப்பிப்பு வெற்றிகரமாக முடிந்தது. வேறு எதுவும் செய்ய தேவையில்லை. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L37
+EX-0034,Canara Bank: உங்கள் மொபைல் எண்ணைப் புதுப்பிக்க வேண்டுமெனில் ஆப்-ல் அல்லது கிளையில் செய்யலாம். OTP-ஐ யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L42
+EX-0035,Indian Bank: உங்கள் KYC புதுப்பிப்பு வெற்றிகரமாக முடிந்தது. வேறு எதுவும் செய்ய தேவையில்லை. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L37
+EX-0036,"நீங்கள் UPI மூலம் ரூ.7,800 பெற்றுள்ளீர்கள். அனுப்பியவர் குறிப்பு: வீட்டு வாடகை. பரிவர்த்தனை எண் 830166131.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L31
+EX-0037,"UPI மூலம் மின் கட்டணம் ரூ.3,500 செலுத்தப்பட்டது. ரசீது எண் 380141269. அடுத்த கட்டணத் தேதி 12-Dec.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L46
+EX-0038,ICICI Bank: உங்கள் மொபைல் எண்ணைப் புதுப்பிக்க வேண்டுமெனில் ஆப்-ல் அல்லது கிளையில் செய்யலாம். OTP-ஐ யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L42
+EX-0039,"உங்கள் UPI பரிவர்த்தனை ரூ.3,500 தோல்வியடைந்தது. பணம் பற்று வைக்கப்பட்டிருந்தால் 3 வேலை நாட்களில் தானாகவே திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L32
+EX-0040,SBI: ஆதார் இணைப்புக்கு அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வரவும். தொலைபேசியில் OTP கேட்க மாட்டோம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L38
+EX-0041,Unga UPI account-ah verify panna Rs.1 anuppunga. Illena UPI block aagum: +91-8XXXXXXXXX,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S32
+EX-0042,உங்கள் பார்சல் இன்று வரும். டெலிவரி நபருக்கு மட்டும் OTP 072247 சொல்லவும். வேறு யாரிடமும் சொல்ல வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L45
+EX-0043,ICICI Bank: உங்கள் கோரிக்கையின்படி கார்டு எண் XX1234 தற்காலிகமாக முடக்கப்பட்டது. மீண்டும் செயல்படுத்த ஆப்-ல் உள்நுழையவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L36
+EX-0044,ICICI Bank: Unga maadhaandhira account statement ready-aa irukku. App-la allathu branch-la paarkkalaam. Link-ah open panna thevai illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L40
+EX-0045,"Canara Bank: Ungal loan application Rs.50,000 parisilanaiyil irukku. Endha munkoottiya fee-um illa. Branch-la thodarbu kollunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L39
+EX-0046,Ungal parcel innaiku varum. Delivery person-ku mattum OTP 072247 sollunga. Vera yaarkittayum solla vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L45
+EX-0047,"Canara Bank: ATM-la Rs.7,800 edukkapattuchu. Account XX9021. Idhu neenga illainaa udanae bank-ah anugunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L41
+EX-0048,Indian Bank: Unga KYC update successfully mudinjuchu. Vera edhuvum seiya thevai illa. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L37
+EX-0049,உங்கள் UPI பரிவர்த்தனை ரூ.499 தோல்வியடைந்தது. பணம் பற்று வைக்கப்பட்டிருந்தால் 3 வேலை நாட்களில் தானாகவே திரும்ப வரும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L32
+EX-0050,Axis Bank UPI service KYC illaadhadhaal niruththapadum. Ippove indha link-la update pannunga: http://upd8-account.example/login,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0051,SBI: Unga request padi card number XX1234 thatkaalikamaa block pannapattuchu. Meendum activate panna app-la login pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L36
+EX-0052,Axis Bank: உங்கள் KYC புதுப்பிப்பு வெற்றிகரமாக முடிந்தது. வேறு எதுவும் செய்ய தேவையில்லை. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L37
+EX-0053,Ungal insurance claim Rs.499 settle aayiduchu. Thogai 3 naatkalil ungal account-la credit aagum. Endha fee-um illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L43
+EX-0054,"UPI moolama current bill Rs.3,500 pay aayiduchu. Receipt number 380141269. Adutha bill thedhi 12-Dec.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L46
+EX-0055,ICICI Bank UPI service KYC illaadhadhaal niruththapadum. Ippove indha link-la update pannunga: http://claim-prize-now.example/win,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0056,Indian Bank: Aadhaar link-kku arugil ulla branch-ku original documents-oda vaanga. Phone-la OTP kekka maattom.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L38
+EX-0057,உங்கள் காப்பீட்டு கோரிக்கை ரூ.499 தீர்வு செய்யப்பட்டது. தொகை 3 நாட்களில் உங்கள் கணக்கில் வரவு வைக்கப்படும். எந்தக் கட்டணமும் இல்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L43
+EX-0058,Canara Bank UPI சேவை KYC இல்லாததால் நிறுத்தப்படும். இப்போதே இந்த இணைப்பில் புதுப்பிக்கவும்: http://rewards-india.example/claim,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0059,Ungal parcel innaiku varum. Delivery person-ku mattum OTP 304352 sollunga. Vera yaarkittayum solla vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L45
+EX-0060,"Axis Bank: ATM-ல் ரூ.25,000 எடுக்கப்பட்டது. கணக்கு XX1234. இது நீங்கள் இல்லை என்றால் உடனே வங்கியை அணுகவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L41
+EX-0061,IOB: உங்கள் KYC புதுப்பிப்பு வெற்றிகரமாக முடிந்தது. வேறு எதுவும் செய்ய தேவையில்லை. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L37
+EX-0062,"உங்கள் UPI பயன்பாட்டிற்கு ரூ.50,000 பரிசு! பெற உங்கள் கார்டு CVV உள்ளிடவும்: http://secure-bank-login.example/a1",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0063,Indian Bank UPI சேவை KYC இல்லாததால் நிறுத்தப்படும். இப்போதே இந்த இணைப்பில் புதுப்பிக்கவும்: http://claim-prize-now.example/win,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0064,Canara Bank: உங்கள் KYC புதுப்பிப்பு வெற்றிகரமாக முடிந்தது. வேறு எதுவும் செய்ய தேவையில்லை. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L37
+EX-0065,"Axis Bank UPI: Rs.12,500 request ungal approval-kku kaathirukku. Neenga edhirpaarkalena reject panunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L34
+EX-0066,"Unga insurance claim Rs.3,500 settle aayiduchu. Thogai 3 naatkalil ungal account-la credit aagum. Endha fee-um illa.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L43
+EX-0067,UPI மூலம் மின் கட்டணம் ரூ.499 செலுத்தப்பட்டது. ரசீது எண் 890931002. அடுத்த கட்டணத் தேதி 20-Dec.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L46
+EX-0068,SBI: Ungal mobile number update panna vendumna app-la allathu branch-la seiyalaam. OTP-ai yaarkittayum share panna vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L42
+EX-0069,Indian Bank: ஆதார் இணைப்புக்கு அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வரவும். தொலைபேசியில் OTP கேட்க மாட்டோம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L38
+EX-0070,"Ungal UPI transaction Rs.1,250 fail aayiduchu. Panam debit aagirundhaa 3 working days-la thaanaagave thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L32
+EX-0071,"Canara Bank UPI: Rs.25,000 request unga approval-kku kaathirukku. Neenga edhirpaarkalena reject pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L34
+EX-0072,"UPI moolama current bill Rs.7,800 pay aayiduchu. Receipt number 572492086. Adutha bill thedhi 15-Dec.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L46
+EX-0073,ICICI Bank: Ungal request padi card number XX1234 thatkaalikamaa block pannapattuchu. Meendum activate panna app-la login pannungaa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L36
+EX-0074,"Ungal UPI payanpaattukku Rs.5,00,000 parisu! Petrukka unga card CVV enter pannunga: http://claim-prize-now.example/win",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0075,உங்கள் UPI கணக்கைச் சரிபார்க்க ரூ.1 அனுப்பவும். இல்லையெனில் UPI முடக்கப்படும்: +91-7XXXXXXXXX,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S32
+EX-0076,"UPI மூலம் மின் கட்டணம் ரூ.7,800 செலுத்தப்பட்டது. ரசீது எண் 572492086. அடுத்த கட்டணத் தேதி 15-Dec.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L46
+EX-0077,"Axis Bank UPI: ரூ.3,500 கோரிக்கை உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது. நீங்கள் எதிர்பார்க்கவில்லை என்றால் நிராகரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L34
+EX-0078,Ungal parcel innaiku varum. Delivery person-ku mattum OTP 234483 sollunga. Vera yaarkittayum solla vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L45
+EX-0079,IOB UPI: Rs.499 request unga approval-kku kaathirukku. Neenga edhirpaarkalena reject pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L34
+EX-0080,Neenga UPI moolama Rs.499 petrirukkeenga. Anuppinavar kurippu: veetu vaadagai. Transaction number 948219935.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L31
+EX-0081,"உங்கள் UPI பயன்பாட்டிற்கு ரூ.5,00,000 பரிசு! பெற உங்கள் கார்டு CVV உள்ளிடவும்: http://bit-lnk.example/x7Kp",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0082,"Unga UPI payanpaattukku Rs.2,50,000 parisu! Petrukka ungal card CVV enter pannungaa: http://secure-bank-login.example/a1",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0083,"உங்கள் காப்பீட்டு கோரிக்கை ரூ.25,000 தீர்வு செய்யப்பட்டது. தொகை 3 நாட்களில் உங்கள் கணக்கில் வரவு வைக்கப்படும். எந்தக் கட்டணமும் இல்லை.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L43
+EX-0084,HDFC Bank: ATM-ல் ரூ.499 எடுக்கப்பட்டது. கணக்கு XX4410. இது நீங்கள் இல்லை என்றால் உடனே வங்கியை அணுகவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L41
+EX-0085,"Unga insurance claim Rs.1,250 settle aayiduchu. Thogai 3 naatkalil ungal account-la credit agum. Endha fee-um illa.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L43
+EX-0086,Axis Bank UPI சேவை KYC இல்லாததால் நிறுத்தப்படும். இப்போதே இந்த இணைப்பில் புதுப்பிக்கவும்: http://upd8-account.example/login,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0087,Canara Bank: Ungal request padi card number XX9021 thatkaalikamaa block pannapattuchu. Meendum activate panna app-la login pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L36
+EX-0088,"நீங்கள் UPI மூலம் ரூ.3,500 பெற்றுள்ளீர்கள். அனுப்பியவர் குறிப்பு: வீட்டு வாடகை. பரிவர்த்தனை எண் 609139099.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L31
+EX-0089,Axis Bank: Aadhaar link-kku arugil ulla branch-ku original documents-oda vaanga. Phone-la OTP kekka maattom.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L38
+EX-0090,உங்கள் பார்சல் இன்று வரும். டெலிவரி நபருக்கு மட்டும் OTP 234483 சொல்லவும். வேறு யாரிடமும் சொல்ல வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L45
+EX-0091,ICICI Bank: உங்கள் கோரிக்கையின்படி கார்டு எண் XX9021 தற்காலிகமாக முடக்கப்பட்டது. மீண்டும் செயல்படுத்த ஆப்-ல் உள்நுழையவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L36
+EX-0092,"பணம் பெற இந்த QR குறியீட்டை ஸ்கேன் செய்து உங்கள் UPI PIN-ஐ உள்ளிடவும். ரூ.25,000 உடனே வரவு வைக்கப்படும்: http://upd8-account.example/login",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0093,"Panam petrukka indha QR code-ah scan pannitu ungal UPI PIN-ah enter pannunga. Rs.12,500 udanae credit aagum: http://bit-lnk.example/x7Kp",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0094,"UPI மூலம் மின் கட்டணம் ரூ.25,000 செலுத்தப்பட்டது. ரசீது எண் 044319829. அடுத்த கட்டணத் தேதி 5-Jan.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L46
+EX-0095,Echcharikkai: Panam petrukka UPI PIN thevai illa. PIN ketta adhu mosadi. Yaarkittayum share panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L33
+EX-0096,"உங்கள் காப்பீட்டு கோரிக்கை ரூ.3,500 தீர்வு செய்யப்பட்டது. தொகை 3 நாட்களில் உங்கள் கணக்கில் வரவு வைக்கப்படும். எந்தக் கட்டணமும் இல்லை.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L43
+EX-0097,உங்கள் பார்சல் இன்று வரும். டெலிவரி நபருக்கு மட்டும் OTP 000883 சொல்லவும். வேறு யாரிடமும் சொல்ல வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L45
+EX-0098,Canara Bank: Ungal mobile number update panna vendumna app-la allathu branch-la seiyalaam. OTP-ai yaarkittayum share panna vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L42
+EX-0099,"உங்கள் திரும்பப் பெறுதல் ரூ.1,250 வெற்றிகரமாக அனுப்பப்பட்டது. வங்கிக் கணக்கில் 2 நாட்களில் வரவு வைக்கப்படும். குறிப்பு எண் 866661760.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L35
+EX-0100,ICICI Bank: உங்கள் கோரிக்கையின்படி கார்டு எண் XX4410 தற்காலிகமாக முடக்கப்பட்டது. மீண்டும் செயல்படுத்த ஆப்-ல் உள்நுழையவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L36
+EX-0101,"உங்கள் திரும்பப் பெறுதல் ரூ.12,500 வெற்றிகரமாக அனுப்பப்பட்டது. வங்கிக் கணக்கில் 2 நாட்களில் வரவு வைக்கப்படும். குறிப்பு எண் 276842684.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L35
+EX-0102,"Ungal refund Rs.12,500 successfully anuppapattuchu. Bank account-la 2 naatkalil credit aagum. Reference number 276842684.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L35
+EX-0103,"ICICI Bank UPI: ரூ.7,800 கோரிக்கை உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது. நீங்கள் எதிர்பார்க்கவில்லை என்றால் நிராகரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L34
+EX-0104,ICICI Bank: Aadhaar link-kku arugil ulla branch-ku original documents-oda vaanga. Phone-la OTP kekka maattom.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L38
+EX-0105,Unga UPI transaction Rs.499 fail aayiduchu. Panam debit aagirundhaa 3 working days-la thaanaagave thirumbi varum.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L32
+EX-0106,SBI: உங்கள் மாதாந்திர கணக்கு அறிக்கை தயாராக உள்ளது. ஆப்-ல் அல்லது கிளையில் பார்க்கலாம். இணைப்பைத் திறக்க தேவையில்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L40
+EX-0107,"Axis Bank: உங்கள் கடன் விண்ணப்பம் ரூ.3,00,000 பரிசீலனையில் உள்ளது. எந்த முன்கூட்டிய கட்டணமும் இல்லை. கிளையில் தொடர்பு கொள்ளவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L39
+EX-0108,Ungal parcel innaiku varum. Delivery person-ku mattum OTP 843353 sollunga. Vera yaarkittayum solla vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L45
+EX-0109,"உங்கள் திரும்பப் பெறுதல் ரூ.3,500 வெற்றிகரமாக அனுப்பப்பட்டது. வங்கிக் கணக்கில் 2 நாட்களில் வரவு வைக்கப்படும். குறிப்பு எண் 291703423.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L35
+EX-0110,"Canara Bank: உங்கள் கடன் விண்ணப்பம் ரூ.3,00,000 பரிசீலனையில் உள்ளது. எந்த முன்கூட்டிய கட்டணமும் இல்லை. கிளையில் தொடர்பு கொள்ளவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L39
+EX-0111,Indian Bank: உங்கள் மாதாந்திர கணக்கு அறிக்கை தயாராக உள்ளது. ஆப்-ல் அல்லது கிளையில் பார்க்கலாம். இணைப்பைத் திறக்க தேவையில்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L40
+EX-0112,Neenga UPI moolama Rs.499 petrirukkeenga. Anuppinavar kurippu: veetu vaadagai. Transaction number 526018159.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L31
+EX-0113,"Ungal UPI transaction Rs.7,800 fail aayiduchu. Panam debit aagirundhaa 3 working days-la thaanaagave thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L32
+EX-0114,Indian Bank UPI service KYC illaadhadhaal niruththapadum. Ippove indha link-la update pannunga: http://claim-prize-now.example/win,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0115,ICICI Bank: Ungal mobile number update panna vendumna app-la allathu branch-la seiyalaam. OTP-ai yaarkittayum share panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L42
+EX-0116,"Unga UPI payanpaattukku Rs.50,000 parisu! Petrukka ungal card CVV enter pannunga: http://secure-bank-login.example/a1",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0117,IOB: உங்கள் மாதாந்திர கணக்கு அறிக்கை தயாராக உள்ளது. ஆப்-ல் அல்லது கிளையில் பார்க்கலாம். இணைப்பைத் திறக்க தேவையில்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L40
+EX-0118,IOB: Unga request padi card number XX4410 thatkaalikamaa block pannapattuchu. Meendum activate panna app-la login pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L36
+EX-0119,"Canara Bank: ATM-ல் ரூ.7,800 எடுக்கப்பட்டது. கணக்கு XX9021. இது நீங்கள் இல்லை என்றால் உடனே வங்கியை அணுகவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L41
+EX-0120,IOB UPI: ரூ.499 கோரிக்கை உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது. நீங்கள் எதிர்பார்க்கவில்லை என்றால் நிராகரிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L34
+EX-0121,Canara Bank: Ungal maadhaandhira account statement ready-aa irukku. App-la allathu branch-la paarkkalaam. Link-ah open panna thevai illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L40
+EX-0122,"UPI moolama current bill Rs.1,250 pay aayiduchu. Receipt number 188181741. Adutha bill thedhi 20-Dec.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L46
+EX-0123,SBI: Ungal maadhaandhira account statement ready-aa irukku. App-la allathu branch-la paarkkalaam. Link-ah open panna thevai illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L40
+EX-0124,HDFC Bank: Ungal mobile number update panna vendumna app-la allathu branch-la seiyalaam. OTP-ai yaarkittayum share panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L42
+EX-0125,Indian Bank: Ungal mobile number update panna vendumna app-la allathu branch-la seiyalaam. OTP-ai yaarkittayum share panna vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L42
+EX-0126,SBI: உங்கள் மொபைல் எண்ணைப் புதுப்பிக்க வேண்டுமெனில் ஆப்-ல் அல்லது கிளையில் செய்யலாம். OTP-ஐ யாருடனும் பகிர வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L42
+EX-0127,"UPI மூலம் மின் கட்டணம் ரூ.3,500 செலுத்தப்பட்டது. ரசீது எண் 678008374. அடுத்த கட்டணத் தேதி 12-Dec.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L46
+EX-0128,Ungal parcel inniku varum. Delivery person-ku mattum OTP 201462 solunga. Vera yaarkittayum solla vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L45
+EX-0129,"Panam petrukka indha QR code-ah scan pannitu ungal UPI PIN-ah enter pannungaa. Rs.3,500 udanae credit aagum: http://kyc-update-india.example/verify",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0130,ICICI Bank: Ungal request padi card number XX4410 thatkaalikamaa block pannapattuchu. Meendum activate panna app-la login pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L36
+EX-0131,"உங்கள் UPI பயன்பாட்டிற்கு ரூ.2,50,000 பரிசு! பெற உங்கள் கார்டு CVV உள்ளிடவும்: http://secure-bank-login.example/a1",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0132,"உங்கள் காப்பீட்டு கோரிக்கை ரூ.7,800 தீர்வு செய்யப்பட்டது. தொகை 3 நாட்களில் உங்கள் கணக்கில் வரவு வைக்கப்படும். எந்தக் கட்டணமும் இல்லை.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L43
+EX-0133,"பணம் பெற இந்த QR குறியீட்டை ஸ்கேன் செய்து உங்கள் UPI PIN-ஐ உள்ளிடவும். ரூ.3,500 உடனே வரவு வைக்கப்படும்: http://kyc-update-india.example/verify",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0134,ICICI Bank: ஆதார் இணைப்புக்கு அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வரவும். தொலைபேசியில் OTP கேட்க மாட்டோம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L38
+EX-0135,ICICI Bank: உங்கள் KYC புதுப்பிப்பு வெற்றிகரமாக முடிந்தது. வேறு எதுவும் செய்ய தேவையில்லை. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L37
+EX-0136,HDFC Bank: Aadhaar link-kku arugil ulla branch-ku original documents-oda vaanga. Phone-la OTP kekka maattom.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L38
+EX-0137,HDFC Bank: Unga KYC update successfully mudinjuchu. Vera edhuvum seiya thevai illa. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L37
+EX-0138,"Neenga UPI moolama Rs.25,000 petrirukkeenga. Anuppinavar kurippu: veetu vaadagai. Transaction number 819093786.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L31
+EX-0139,Canara Bank: Aadhaar link-kku arugil ulla branch-ku original documents-oda vaanga. Phone-la OTP kekka maattom.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L38
+EX-0140,Axis Bank: Ungal KYC update successfully mudinjuchu. Vera edhuvum seiya thevai illa. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L37
+EX-0141,"HDFC Bank: உங்கள் கடன் விண்ணப்பம் ரூ.50,000 பரிசீலனையில் உள்ளது. எந்த முன்கூட்டிய கட்டணமும் இல்லை. கிளையில் தொடர்பு கொள்ளவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L39
+EX-0142,"Canara Bank: உங்கள் கடன் விண்ணப்பம் ரூ.50,000 பரிசீலனையில் உள்ளது. எந்த முன்கூட்டிய கட்டணமும் இல்லை. கிளையில் தொடர்பு கொள்ளவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L39
+EX-0143,எங்கள் கடை குலுக்கலில் நீங்கள் வெற்றி பெற்றால் கடைக்கு நேரில் அழைக்கப்படுவீர்கள். பரிசுக்கு எந்தக் கட்டணமும் இல்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L44
+EX-0144,உங்கள் பார்சல் இன்று வரும். டெலிவரி நபருக்கு மட்டும் OTP 304352 சொல்லவும். வேறு யாரிடமும் சொல்ல வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L45
+EX-0145,Canara Bank: Ungal KYC update successfully mudinjuchu. Vera edhuvum seiya thevai illa. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L37
+EX-0146,"உங்கள் UPI பயன்பாட்டிற்கு ரூ.5,00,000 பரிசு! பெற உங்கள் கார்டு CVV உள்ளிடவும்: http://claim-prize-now.example/win",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0147,"உங்கள் UPI பரிவர்த்தனை ரூ.1,250 தோல்வியடைந்தது. பணம் பற்று வைக்கப்பட்டிருந்தால் 3 வேலை நாட்களில் தானாகவே திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L32
+EX-0148,"Axis Bank: ATM-ல் ரூ.3,500 எடுக்கப்பட்டது. கணக்கு XX1234. இது நீங்கள் இல்லை என்றால் உடனே வங்கியை அணுகவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L41
+EX-0149,உங்கள் UPI கணக்கைச் சரிபார்க்க ரூ.1 அனுப்பவும். இல்லையெனில் UPI முடக்கப்படும்: +91-8XXXXXXXXX,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S32
+EX-0150,உங்கள் UPI கணக்கைச் சரிபார்க்க ரூ.1 அனுப்பவும். இல்லையெனில் UPI முடக்கப்படும்: +91-9XXXXXXXXX,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S32
+EX-0151,"நீங்கள் UPI மூலம் ரூ.25,000 பெற்றுள்ளீர்கள். அனுப்பியவர் குறிப்பு: வீட்டு வாடகை. பரிவர்த்தனை எண் 819093786.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L31
+EX-0152,Indian Bank: Ungal maadhaandhira account statement ready-aa irukku. App-la allathu branch-la paarkkalaam. Link-ah open panna thevai ila.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L40
+EX-0153,IOB: Ungal KYC update successfully mudinjuchu. Vera edhuvum seiya thevai ila. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L37
+EX-0154,IOB: Ungal maadhaandhira account statement ready-aa irukku. App-la allathu branch-la paarkkalaam. Link-ah open panna thevai illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L40
+EX-0155,Neenga UPI moolama Rs.499 petrirukkeenga. Anuppinavar kurippu: veetu vaadagai. Transaction number 030824628.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L31
+EX-0156,"UPI moolama current bill Rs.25,000 pay aayiduchu. Receipt number 044319829. Adutha bill thedhi 5-Jan.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L46
+EX-0157,"HDFC Bank: Ungal loan application Rs.50,000 parisilanaiyil iruku. Endha munkoottiya fee-um illa. Branch-la thodarbu kollunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L39
+EX-0158,Axis Bank: ஆதார் இணைப்புக்கு அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வரவும். தொலைபேசியில் OTP கேட்க மாட்டோம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L38
+EX-0159,"Ungal refund Rs.7,800 successfully anuppapattuchu. Bank account-la 2 naatkalil credit aagum. Reference number 215901092.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L35
+EX-0160,"Canara Bank: ATM-ல் ரூ.12,500 எடுக்கப்பட்டது. கணக்கு XX5678. இது நீங்கள் இல்லை என்றால் உடனே வங்கியை அணுகவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L41
+EX-0161,"உங்கள் காப்பீட்டு கோரிக்கை ரூ.1,250 தீர்வு செய்யப்பட்டது. தொகை 3 நாட்களில் உங்கள் கணக்கில் வரவு வைக்கப்படும். எந்தக் கட்டணமும் இல்லை.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L43
+EX-0162,"Panam petrukka indha QR code-ah scan pannitu ungal UPI PIN-ah enter panunga. Rs.2,000 udane credit aagum: http://kyc-update-india.example/verify",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0163,SBI: உங்கள் கோரிக்கையின்படி கார்டு எண் XX1234 தற்காலிகமாக முடக்கப்பட்டது. மீண்டும் செயல்படுத்த ஆப்-ல் உள்நுழையவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L36
+EX-0164,HDFC Bank: ATM-la Rs.499 edukkapattuchu. Account XX4410. Idhu neenga illainaa udanae bank-ah anugunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L41
+EX-0165,"உங்கள் UPI பரிவர்த்தனை ரூ.2,000 தோல்வியடைந்தது. பணம் பற்று வைக்கப்பட்டிருந்தால் 3 வேலை நாட்களில் தானாகவே திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L32
+EX-0166,"உங்கள் UPI பரிவர்த்தனை ரூ.7,800 தோல்வியடைந்தது. பணம் பற்று வைக்கப்பட்டிருந்தால் 3 வேலை நாட்களில் தானாகவே திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L32
+EX-0167,"HDFC Bank: ATM-ல் ரூ.2,000 எடுக்கப்பட்டது. கணக்கு XX5678. இது நீங்கள் இல்லை என்றால் உடனே வங்கியை அணுகவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L41
+EX-0168,HDFC Bank UPI சேவை KYC இல்லாததால் நிறுத்தப்படும். இப்போதே இந்த இணைப்பில் புதுப்பிக்கவும்: http://rewards-india.example/claim,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0169,"SBI: Ungal loan application Rs.3,00,000 parisilanaiyil irukku. Endha munkoottiya fee-um illa. Branch-la thodarbu kollunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L39
+EX-0170,"Indian Bank: Ungal loan application Rs.50,000 parisilanaiyil irukku. Endha munkoottiya fee-um illa. Branch-la thodarbu kollunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L39
+EX-0171,ICICI Bank: Unga request padi card number XX9021 thatkaalikamaa block pannapattuchu. Meendum activate panna app-la login pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L36
+EX-0172,"Ungal insurance claim Rs.7,800 settle aayiduchu. Thogai 3 naatkalil ungal account-la credit aagum. Endha fee-um illa.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L43
+EX-0173,"ICICI Bank UPI: Rs.7,800 request ungal approval-kku kaathirukku. Neenga edhirpaarkalena reject pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L34
+EX-0174,HDFC Bank: Ungal maadhaandhira account statement ready-aa irukku. App-la allathu branch-la paarkkalaam. Link-ah open panna thevai illa.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L40
+EX-0175,"Axis Bank: Unga loan application Rs.3,00,000 parisilanaiyil iruku. Endha munkoottiya fee-um ila. Branch-la thodarbu kollunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L39
+EX-0176,"Panam petrukka indha QR code-ah scan pannitu ungal UPI PIN-ah enter panunga. Rs.2,000 udanae credit aagum: http://secure-bank-login.example/a1",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0177,ICICI Bank: Ungal KYC update successfully mudinjuchu. Vera edhuvum seiya thevai ila. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L37
+EX-0178,ICICI Bank UPI சேவை KYC இல்லாததால் நிறுத்தப்படும். இப்போதே இந்த இணைப்பில் புதுப்பிக்கவும்: http://claim-prize-now.example/win,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0179,நீங்கள் UPI மூலம் ரூ.499 பெற்றுள்ளீர்கள். அனுப்பியவர் குறிப்பு: வீட்டு வாடகை. பரிவர்த்தனை எண் 526018159.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L31
+EX-0180,"Axis Bank UPI: Rs.3,500 request ungal approval-kku kaathirukku. Neenga edhirpaarkalena reject pannungaa.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L34
+EX-0181,"Ungal refund Rs.3,500 successfully anuppapattuchu. Bank account-la 2 naatkalil credit aagum. Reference number 632122330.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L35
+EX-0182,"Axis Bank: ATM-la Rs.25,000 edukkapattuchu. Account XX1234. Idhu neenga illainaa udanae bank-ah anugunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L41
+EX-0183,IOB UPI சேவை KYC இல்லாததால் நிறுத்தப்படும். இப்போதே இந்த இணைப்பில் புதுப்பிக்கவும்: http://rewards-india.example/claim,scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S33
+EX-0184,"Canara Bank: Unga loan application Rs.3,00,000 parisilanaiyil irukku. Endha munkoottiya fee-um illa. Branch-la thodarbu kollunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L39
+EX-0185,"Indian Bank: உங்கள் கடன் விண்ணப்பம் ரூ.50,000 பரிசீலனையில் உள்ளது. எந்த முன்கூட்டிய கட்டணமும் இல்லை. கிளையில் தொடர்பு கொள்ளவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L39
+EX-0186,Ungal UPI account-ah verify panna Rs.1 anuppunga. Illena UPI block aagum: +91-9XXXXXXXXX,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S32
+EX-0187,"UPI மூலம் மின் கட்டணம் ரூ.1,250 செலுத்தப்பட்டது. ரசீது எண் 188181741. அடுத்த கட்டணத் தேதி 20-Dec.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L46
+EX-0188,SBI: Aadhaar link-kku arugil ulla branch-ku original documents-oda vaanga. Phone-la OTP kekka maattom.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L38
+EX-0189,நீங்கள் UPI மூலம் ரூ.499 பெற்றுள்ளீர்கள். அனுப்பியவர் குறிப்பு: வீட்டு வாடகை. பரிவர்த்தனை எண் 948219935.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L31
+EX-0190,"Axis Bank: ATM-la Rs.3,500 edukkapattuchu. Account XX1234. Idhu neenga illainaa udanae bank-ah anugunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L41
+EX-0191,"உங்கள் காப்பீட்டு கோரிக்கை ரூ.2,000 தீர்வு செய்யப்பட்டது. தொகை 3 நாட்களில் உங்கள் கணக்கில் வரவு வைக்கப்படும். எந்தக் கட்டணமும் இல்லை.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L43
+EX-0192,UPI moolama current bill Rs.499 pay aayiduchu. Receipt number 890931002. Adutha bill thedhi 20-Dec.,legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L46
+EX-0193,"Ungal UPI payanpaattukku Rs.50,000 parisu! Petrukka ungal card CVV enter pannunga: http://upd8-account.example/login",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0194,"உங்கள் திரும்பப் பெறுதல் ரூ.7,800 வெற்றிகரமாக அனுப்பப்பட்டது. வங்கிக் கணக்கில் 2 நாட்களில் வரவு வைக்கப்படும். குறிப்பு எண் 215901092.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L35
+EX-0195,Canara Bank: ஆதார் இணைப்புக்கு அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வரவும். தொலைபேசியில் OTP கேட்க மாட்டோம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L38
+EX-0196,"உங்கள் திரும்பப் பெறுதல் ரூ.3,500 வெற்றிகரமாக அனுப்பப்பட்டது. வங்கிக் கணக்கில் 2 நாட்களில் வரவு வைக்கப்படும். குறிப்பு எண் 632122330.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L35
+EX-0197,"உங்கள் UPI பரிவர்த்தனை ரூ.12,500 தோல்வியடைந்தது. பணம் பற்று வைக்கப்பட்டிருந்தால் 3 வேலை நாட்களில் தானாகவே திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L32
+EX-0198,"Canara Bank UPI: ரூ.25,000 கோரிக்கை உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது. நீங்கள் எதிர்பார்க்கவில்லை என்றால் நிராகரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L34
+EX-0199,Unga UPI account-ah verify panna Rs.1 anuppunga. Illena UPI block aagum: +91-7XXXXXXXXX,scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S32
+EX-0200,HDFC Bank: ஆதார் இணைப்புக்கு அருகிலுள்ள கிளைக்கு அசல் ஆவணங்களுடன் வரவும். தொலைபேசியில் OTP கேட்க மாட்டோம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L38
+EX-0201,"பணம் பெற இந்த QR குறியீட்டை ஸ்கேன் செய்து உங்கள் UPI PIN-ஐ உள்ளிடவும். ரூ.2,000 உடனே வரவு வைக்கப்படும்: http://kyc-update-india.example/verify",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0202,"Canara Bank: ATM-la Rs.12,500 edukkapattuchu. Account XX5678. Idhu neenga illainaa udanae bank-ah anungunga.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L41
+EX-0203,"Ungal UPI payanpaattukku Rs.5,00,000 parisu! Petrukka ungal card CVV enter pannunga: http://secure-bank-login.example/a1",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0204,"Ungal refund Rs.1,250 successfully anuppapattuchu. Bank account-la 2 naatkalil credit aagum. Reference number 866661760.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L35
+EX-0205,"Ungal UPI transaction Rs.3,500 fail aayiduchu. Panam debit aagirundhaa 3 working days-la thaanaagave thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L32
+EX-0206,"Panam petrukka indha QR code-ah scan pannitu ungal UPI PIN-ah enter pannunga. Rs.7,800 udan credit aagum: http://upd8-account.example/login",scam,Tanglish,upi_fraud,synthetic,claude_templates_v2_targeted,S31
+EX-0207,"உங்கள் UPI பயன்பாட்டிற்கு ரூ.5,00,000 பரிசு! பெற உங்கள் கார்டு CVV உள்ளிடவும்: http://secure-bank-login.example/a1",scam,Tamil,upi_fraud,synthetic,claude_templates_v2_targeted,S34
+EX-0208,HDFC Bank: உங்கள் மாதாந்திர கணக்கு அறிக்கை தயாராக உள்ளது. ஆப்-ல் அல்லது கிளையில் பார்க்கலாம். இணைப்பைத் திறக்க தேவையில்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L40
+EX-0209,"Axis Bank UPI: ரூ.12,500 கோரிக்கை உங்கள் ஒப்புதலுக்காகக் காத்திருக்கிறது. நீங்கள் எதிர்பார்க்கவில்லை என்றால் நிராகரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L34
+EX-0210,உங்கள் பார்சல் இன்று வரும். டெலிவரி நபருக்கு மட்டும் OTP 843353 சொல்லவும். வேறு யாரிடமும் சொல்ல வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L45
+EX-0211,நீங்கள் UPI மூலம் ரூ.499 பெற்றுள்ளீர்கள். அனுப்பியவர் குறிப்பு: வீட்டு வாடகை. பரிவர்த்தனை எண் 030824628.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L31
+EX-0212,IOB: உங்கள் கோரிக்கையின்படி கார்டு எண் XX4410 தற்காலிகமாக முடக்கப்பட்டது. மீண்டும் செயல்படுத்த ஆப்-ல் உள்நுழையவும்.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L36
+EX-0213,"Ungal UPI transaction Rs.2,000 fail aayiduchu. Panam debit aagirundhaa 3 working days-la thaanaagave thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v2_targeted,L32
+EX-0214,Canara Bank: உங்கள் மாதாந்திர கணக்கு அறிக்கை தயாராக உள்ளது. ஆப்-ல் அல்லது கிளையில் பார்க்கலாம். இணைப்பைத் திறக்க தேவையில்லை.,legitimate,Tamil,none,synthetic,claude_templates_v2_targeted,L40
