@@ -1,0 +1,527 @@
+﻿message_id,message_text,label,language_group,scam_type,source_type,source_reference,variant_group_id
+TA-0002,"வருமான வரித் துறை: உங்களுக்கு ரூ.1,250 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://upd8-account.example/login",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0003,"உங்கள் மின் கட்டணம் ரூ.25,000 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 750017012. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0004,"வருமான வரித் துறை: உங்களுக்கு ரூ.25,000 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://claim-prize-now.example/win",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0005,"Canara Bank: உங்கள் கணக்கு XX1234-ல் ரூ.499 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.18,900.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0008,"Canara Bank: உங்கள் கணக்கு XX4410-ல் ரூ.3,500 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.42,310.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0009,"போக்குவரத்து விதிமீறல் அபராதம் ரூ.2,000 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0010,சைபர் குற்றப் பிரிவு: உங்கள் ஆதார் எண் சட்டவிரோத நடவடிக்கையில் பயன்படுத்தப்பட்டுள்ளது. கைதைத் தவிர்க்க உடனே இந்த எண்ணை அழைக்கவும்: +91-8XXXXXXXXX,scam,Tamil,authority_impersonation,synthetic,claude_templates_v1,S14
+TA-0011,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.1,499 செலுத்தினால் கிடைக்கும்: +91-7XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0013,617979 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0014,உங்கள் HDFC Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://rewards-india.example/claim,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0015,தவறுதலாக உங்கள் கணக்கிற்கு ரூ.499 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-7XXXXXXXXX,scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0016,உங்கள் HDFC Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://bit-lnk.example/x7Kp,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0018,"Indian Bank: உங்கள் கிரெடிட் கார்டு பில் ரூ.2,000 உருவாக்கப்பட்டது. கடைசி தேதி 15-Dec. ஆப்-ல் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0019,"Axis Bank: உங்கள் கடன் தவணை ரூ.25,000 வரும் 15-Dec அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0021,"உங்கள் Canara Bank கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.3,500 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://bit-lnk.example/x7Kp",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0022,ரேஷன் கார்டு புதுப்பிப்பு: ஆதார் இணைக்காவிட்டால் உங்கள் ரேஷன் நிறுத்தப்படும். இப்போதே இணைக்க: http://claim-prize-now.example/win,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S22
+TA-0023,"உங்கள் SBI கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.3,500 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://bit-lnk.example/x7Kp",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0024,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 899441. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0025,"அரசு கல்வி உதவித்தொகை ரூ.2,50,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://kyc-update-india.example/verify",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0026,உங்கள் ஆதார் எண் இன்று முடக்கப்படும். தவிர்க்க OTP மூலம் உறுதிப்படுத்தவும்: http://rewards-india.example/claim,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S26
+TA-0029,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.3,500 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-8XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0031,இலவச 3 மாத ரீசார்ஜ் சலுகை! இன்று மட்டும். உங்கள் எண்ணை உள்ளிட்டு PIN-ஐ உறுதிப்படுத்தவும்: http://kyc-update-india.example/verify,scam,Tamil,recharge_scam,synthetic,claude_templates_v1,S27
+TA-0032,"அரசு கல்வி உதவித்தொகை ரூ.5,00,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://claim-prize-now.example/win",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0035,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.2,50,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0040,உங்கள் HDFC Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://secure-bank-login.example/a1,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0041,SBI: உங்கள் கிரெடிட் கார்டு பில் ரூ.499 உருவாக்கப்பட்டது. கடைசி தேதி 5-Jan. ஆப்-ல் செலுத்தலாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0043,"தவறுதலாக உங்கள் கணக்கிற்கு ரூ.12,500 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-8XXXXXXXXX",scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0044,464715 என்பது உங்கள் Axis Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0045,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 033419182 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0047,"உங்களுக்கு ரூ.1,00,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.2,999 செலுத்தவும்: http://rewards-india.example/claim",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0048,891135 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0049,"உங்களுக்கு ரூ.25,000 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0052,"வருமான வரித் துறை: உங்களுக்கு ரூ.7,800 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://upd8-account.example/login",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0054,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.10,00,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.1,499 செலுத்தவும்: http://bit-lnk.example/x7Kp",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0055,"உங்கள் Indian Bank கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.3,500 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://bit-lnk.example/x7Kp",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0056,Canara Bank: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0057,உங்கள் ICICI Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://secure-bank-login.example/a1,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0059,"உங்களுக்கு ரூ.50,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.199 செலுத்தவும்: http://claim-prize-now.example/win",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0060,உங்கள் ICICI Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://bit-lnk.example/x7Kp,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0061,"உங்கள் மின் கட்டணம் ரூ.1,250 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 637454589. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0062,"உங்களுக்கு ரூ.1,00,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.499 செலுத்தவும்: http://upd8-account.example/login",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0063,"அரசு கல்வி உதவித்தொகை ரூ.50,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://secure-bank-login.example/a1",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0067,எங்கள் VIP குழுவில் சேருங்கள்! ஒரு வாரத்தில் முதலீட்டை இரட்டிப்பாக்கலாம். உறுதியான லாபம். சேர: http://kyc-update-india.example/verify,scam,Tamil,investment_scam,synthetic,claude_templates_v1,S15
+TA-0068,"ICICI Bank: உங்கள் கிரெடிட் கார்டு பில் ரூ.1,250 உருவாக்கப்பட்டது. கடைசி தேதி 5-Jan. ஆப்-ல் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0069,SBI: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0070,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 074466. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0071,எங்கள் VIP குழுவில் சேருங்கள்! ஒரு வாரத்தில் முதலீட்டை இரட்டிப்பாக்கலாம். உறுதியான லாபம். சேர: http://bit-lnk.example/x7Kp,scam,Tamil,investment_scam,synthetic,claude_templates_v1,S15
+TA-0073,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.50,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0074,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 914858078 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0075,"உங்களுக்கு ரூ.3,500 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0078,593752 என்பது உங்கள் ICICI Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0079,"உங்களுக்கு ரூ.2,000 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0080,"போக்குவரத்து விதிமீறல் அபராதம் ரூ.3,500 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0082,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 538758. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0083,610143 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0084,ரேஷன் கார்டு புதுப்பிப்பு: ஆதார் இணைக்காவிட்டால் உங்கள் ரேஷன் நிறுத்தப்படும். இப்போதே இணைக்க: http://kyc-update-india.example/verify,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S22
+TA-0085,சைபர் குற்றப் பிரிவு: உங்கள் ஆதார் எண் சட்டவிரோத நடவடிக்கையில் பயன்படுத்தப்பட்டுள்ளது. கைதைத் தவிர்க்க உடனே இந்த எண்ணை அழைக்கவும்: +91-9XXXXXXXXX,scam,Tamil,authority_impersonation,synthetic,claude_templates_v1,S14
+TA-0087,"உங்கள் ஆர்டருக்கான ரூ.1,250 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0089,"அரசு கல்வி உதவித்தொகை ரூ.10,00,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://kyc-update-india.example/verify",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0092,சைபர் குற்றப் பிரிவு: உங்கள் ஆதார் எண் சட்டவிரோத நடவடிக்கையில் பயன்படுத்தப்பட்டுள்ளது. கைதைத் தவிர்க்க உடனே இந்த எண்ணை அழைக்கவும்: +91-7XXXXXXXXX,scam,Tamil,authority_impersonation,synthetic,claude_templates_v1,S14
+TA-0093,"உங்கள் சம்பளம் ரூ.2,000 XX5678 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0096,"உங்களுக்கு ரூ.50,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.99 செலுத்தவும்: http://upd8-account.example/login",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0098,"உங்கள் ஆர்டருக்கான ரூ.2,000 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0099,உங்கள் Indian Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://bit-lnk.example/x7Kp,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0100,நாளை மாலை 5 மணிக்கு கோவிலுக்குப் போகலாமா? நீயும் வருகிறாயா?,legitimate,Tamil,none,synthetic,claude_templates_v1,L18
+TA-0101,"உங்கள் சம்பளம் ரூ.3,500 XX4410 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0102,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 775170166. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0103,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 933163735. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0106,799371 என்பது உங்கள் Indian Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0107,தீபாவளி வாழ்த்துகள்! எங்கள் கடையில் நாளை முதல் 10% தள்ளுபடி. நேரில் வருகை தரவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L28
+TA-0108,"வருமான வரித் துறை: உங்களுக்கு ரூ.3,500 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://kyc-update-india.example/verify",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0109,பள்ளி அறிவிப்பு: நாளை பெற்றோர் சந்திப்புக் கூட்டம் காலை 9 மணிக்கு நடைபெறும். அனைவரும் கலந்துகொள்ளவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L17
+TA-0110,596575 என்பது உங்கள் Axis Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0111,உங்கள் HDFC Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://upd8-account.example/login,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0112,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.2,999 செலுத்தினால் கிடைக்கும்: +91-7XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0114,"உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.3,500 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0116,"வருமான வரித் துறை: உங்களுக்கு ரூ.1,250 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://kyc-update-india.example/verify",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0117,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 838663177. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0121,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.1,500 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.999 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-8XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0122,உங்கள் சிலிண்டர் மானியம் நிறுத்தப்படும். ஆதார் இணைப்பை உறுதிசெய்ய இங்கே உள்ளிடவும்: http://upd8-account.example/login,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S18
+TA-0123,"அரசு கல்வி உதவித்தொகை ரூ.2,50,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://bit-lnk.example/x7Kp",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0124,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 534655. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0126,ரேஷன் கார்டு புதுப்பிப்பு: ஆதார் இணைக்காவிட்டால் உங்கள் ரேஷன் நிறுத்தப்படும். இப்போதே இணைக்க: http://secure-bank-login.example/a1,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S22
+TA-0128,"மின் கட்டணம் ரூ.25,000 12-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0129,இலவச 3 மாத ரீசார்ஜ் சலுகை! இன்று மட்டும். உங்கள் எண்ணை உள்ளிட்டு PIN-ஐ உறுதிப்படுத்தவும்: http://secure-bank-login.example/a1,scam,Tamil,recharge_scam,synthetic,claude_templates_v1,S27
+TA-0130,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 190340438 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0131,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.3,000 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.199 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-8XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0132,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 994883755. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0133,"அரசு கல்வி உதவித்தொகை ரூ.25,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://bit-lnk.example/x7Kp",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0134,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.499 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-7XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0135,622444 என்பது உங்கள் Indian Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0138,எங்கள் VIP குழுவில் சேருங்கள்! ஒரு வாரத்தில் முதலீட்டை இரட்டிப்பாக்கலாம். உறுதியான லாபம். சேர: http://upd8-account.example/login,scam,Tamil,investment_scam,synthetic,claude_templates_v1,S15
+TA-0139,"மின் கட்டணம் ரூ.3,500 15-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0140,உங்கள் Indian Bank வங்கிக் கணக்கு 24 மணி நேரத்தில் செயலிழக்கும். PAN எண்ணைச் சரிபார்க்க இப்போதே இந்த இணைப்பைத் திறக்கவும்: http://claim-prize-now.example/win,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S02
+TA-0141,"தவறுதலாக உங்கள் கணக்கிற்கு ரூ.25,000 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-9XXXXXXXXX",scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0142,"IOB எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0143,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.2,000 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-7XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0144,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.50,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://kyc-update-india.example/verify",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0146,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 287721753. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0148,"உங்கள் சம்பளம் ரூ.12,500 XX5678 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0150,"SBI: உங்கள் கணக்கு XX9021-ல் ரூ.25,000 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.42,310.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0151,238282 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0153,உங்கள் ஆதார் எண் இன்று முடக்கப்படும். தவிர்க்க OTP மூலம் உறுதிப்படுத்தவும்: http://kyc-update-india.example/verify,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S26
+TA-0156,"உங்கள் சம்பளம் ரூ.1,250 XX4410 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0157,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.499 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-8XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0158,TNEB அறிவிப்பு: நிலுவையில் உள்ள மின் கட்டணம் செலுத்தப்படாததால் இன்று இரவு 9.30 மணிக்கு உங்கள் மின் இணைப்பு துண்டிக்கப்படும். உடனே அழைக்கவும்: +91-9XXXXXXXXX,scam,Tamil,utility_threat,synthetic,claude_templates_v1,S07
+TA-0159,"Axis Bank எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0161,"Axis Bank: உங்கள் கடன் தவணை ரூ.12,500 வரும் 20-Dec அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0163,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.25,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.99 செலுத்தவும்: http://kyc-update-india.example/verify",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0164,உங்கள் ஆதார் எண் இன்று முடக்கப்படும். தவிர்க்க OTP மூலம் உறுதிப்படுத்தவும்: http://claim-prize-now.example/win,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S26
+TA-0165,உங்கள் சிலிண்டர் மானியம் நிறுத்தப்படும். ஆதார் இணைப்பை உறுதிசெய்ய இங்கே உள்ளிடவும்: http://secure-bank-login.example/a1,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S18
+TA-0166,"மின் கட்டணம் ரூ.12,500 20-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0167,"உங்கள் மின் கட்டணம் ரூ.1,250 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 604223253. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0169,416724 என்பது உங்கள் Axis Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0171,982507 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0172,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.1,500 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.1,499 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-9XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0174,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.3,000 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.999 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-8XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0175,"ICICI Bank எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0176,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.10,00,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.999 செலுத்தவும்: http://secure-bank-login.example/a1",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0177,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 917798270. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0178,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 074517133 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0179,போக்குவரத்து விதிமீறல் அபராதம் ரூ.499 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0180,"போக்குவரத்து விதிமீறல் அபராதம் ரூ.7,800 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0182,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 488510272. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0183,IOB: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0186,எங்கள் VIP குழுவில் சேருங்கள்! ஒரு வாரத்தில் முதலீட்டை இரட்டிப்பாக்கலாம். உறுதியான லாபம். சேர: http://secure-bank-login.example/a1,scam,Tamil,investment_scam,synthetic,claude_templates_v1,S15
+TA-0187,751401 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0188,"IOB: உங்கள் கணக்கு XX5678-ல் ரூ.7,800 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.18,900.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0189,"மின் கட்டணம் ரூ.12,500 15-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0190,"உங்கள் மின் கட்டணம் ரூ.7,800 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 584982544. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0192,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 627828274 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0193,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.199 செலுத்தினால் கிடைக்கும்: +91-8XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0196,HDFC Bank: உங்கள் கடன் தவணை ரூ.499 வரும் 15-Dec அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0197,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.199 செலுத்தினால் கிடைக்கும்: +91-9XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0200,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.7,800 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-9XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0204,உங்கள் ஆதார் எண் இன்று முடக்கப்படும். தவிர்க்க OTP மூலம் உறுதிப்படுத்தவும்: http://upd8-account.example/login,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S26
+TA-0206,"SBI: உங்கள் கணக்கு XX1234-ல் ரூ.2,000 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.1,240.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0208,தவறுதலாக உங்கள் கணக்கிற்கு ரூ.499 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-8XXXXXXXXX,scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0210,"உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.12,500 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0213,"உங்களுக்கு ரூ.1,250 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0214,"உங்களுக்கு ரூ.1,00,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.99 செலுத்தவும்: http://kyc-update-india.example/verify",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0215,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.25,000 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-9XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0216,HDFC Bank: உங்கள் கடன் தவணை ரூ.499 வரும் 20-Dec அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0217,"Indian Bank எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0219,"உங்கள் சம்பளம் ரூ.12,500 XX1234 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0220,"மின் கட்டணம் ரூ.7,800 12-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0221,"உங்கள் மின் கட்டணம் ரூ.3,500 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 294667116. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0222,உங்கள் இன்றைய தினசரி 1.5GB டேட்டா வரம்பில் 90% பயன்படுத்தப்பட்டுள்ளது. நாளை புதுப்பிக்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L29
+TA-0224,ரேஷன் கார்டு புதுப்பிப்பு: ஆதார் இணைக்காவிட்டால் உங்கள் ரேஷன் நிறுத்தப்படும். இப்போதே இணைக்க: http://rewards-india.example/claim,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S22
+TA-0225,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 507236887 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0226,"வருமான வரித் துறை: உங்களுக்கு ரூ.3,500 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://bit-lnk.example/x7Kp",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0227,TNEB அறிவிப்பு: நிலுவையில் உள்ள மின் கட்டணம் செலுத்தப்படாததால் இன்று இரவு 9.30 மணிக்கு உங்கள் மின் இணைப்பு துண்டிக்கப்படும். உடனே அழைக்கவும்: +91-7XXXXXXXXX,scam,Tamil,utility_threat,synthetic,claude_templates_v1,S07
+TA-0228,"அரசு கல்வி உதவித்தொகை ரூ.50,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://rewards-india.example/claim",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0231,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.50,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.499 செலுத்தவும்: http://claim-prize-now.example/win",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0232,"உங்களுக்கு ரூ.12,500 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0233,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 574374. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0234,ரேஷன் கார்டு புதுப்பிப்பு: ஆதார் இணைக்காவிட்டால் உங்கள் ரேஷன் நிறுத்தப்படும். இப்போதே இணைக்க: http://upd8-account.example/login,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S22
+TA-0235,793564 என்பது உங்கள் Indian Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0237,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.2,50,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.1,499 செலுத்தவும்: http://bit-lnk.example/x7Kp",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0238,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 099917. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0239,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.5,000 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.1,499 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-8XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0241,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.25,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0242,398280 என்பது உங்கள் Canara Bank பரிவர்த்தனைக்கான OTP. இதை யாருடனும் பகிர வேண்டாம். வங்கி ஊழியர்கள் ஒருபோதும் OTP கேட்க மாட்டார்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L03
+TA-0243,நினைவூட்டல்: நாளை காலை 10 மணிக்கு டாக்டருடன் உங்கள் சந்திப்பு உள்ளது. மாற்ற வேண்டுமெனில் மருத்துவமனையை அழைக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L10
+TA-0244,உங்கள் ஆதார் எண் இன்று முடக்கப்படும். தவிர்க்க OTP மூலம் உறுதிப்படுத்தவும்: http://bit-lnk.example/x7Kp,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S26
+TA-0245,இலவச 3 மாத ரீசார்ஜ் சலுகை! இன்று மட்டும். உங்கள் எண்ணை உள்ளிட்டு PIN-ஐ உறுதிப்படுத்தவும்: http://claim-prize-now.example/win,scam,Tamil,recharge_scam,synthetic,claude_templates_v1,S27
+TA-0246,"IOB: உங்கள் கிரெடிட் கார்டு பில் ரூ.25,000 உருவாக்கப்பட்டது. கடைசி தேதி 15-Dec. ஆப்-ல் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0247,"தவறுதலாக உங்கள் கணக்கிற்கு ரூ.1,250 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-9XXXXXXXXX",scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0249,ரேஷன் கார்டு புதுப்பிப்பு: ஆதார் இணைக்காவிட்டால் உங்கள் ரேஷன் நிறுத்தப்படும். இப்போதே இணைக்க: http://bit-lnk.example/x7Kp,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S22
+TA-0251,"உங்கள் Canara Bank கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.1,250 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://bit-lnk.example/x7Kp",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0253,உங்கள் சிம் கார்டு KYC நிலுவையில் உள்ளது. 2 மணி நேரத்தில் இணைப்பு நிறுத்தப்படும். இப்போதே அழைக்கவும்: +91-8XXXXXXXXX,scam,Tamil,sim_block,synthetic,claude_templates_v1,S13
+TA-0254,"உங்கள் SBI கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.25,000 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://secure-bank-login.example/a1",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0255,"Canara Bank எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0256,"மின் கட்டணம் ரூ.7,800 20-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0257,"உங்கள் ஆர்டருக்கான ரூ.499 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0258,"உங்களுக்கு ரூ.50,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.1,499 செலுத்தவும்: http://claim-prize-now.example/win",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0260,உங்கள் சிலிண்டர் மானியம் நிறுத்தப்படும். ஆதார் இணைப்பை உறுதிசெய்ய இங்கே உள்ளிடவும்: http://bit-lnk.example/x7Kp,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S18
+TA-0261,இலவச 3 மாத ரீசார்ஜ் சலுகை! இன்று மட்டும். உங்கள் எண்ணை உள்ளிட்டு PIN-ஐ உறுதிப்படுத்தவும்: http://upd8-account.example/login,scam,Tamil,recharge_scam,synthetic,claude_templates_v1,S27
+TA-0262,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.25,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://claim-prize-now.example/win",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0263,"உங்களுக்கு ரூ.7,800 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0264,உங்கள் சிலிண்டர் மானியம் நிறுத்தப்படும். ஆதார் இணைப்பை உறுதிசெய்ய இங்கே உள்ளிடவும்: http://claim-prize-now.example/win,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S18
+TA-0265,"SBI: உங்கள் கடன் தவணை ரூ.25,000 வரும் 12-Dec அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0266,"உங்கள் மின் கட்டணம் ரூ.12,500 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 206436110. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0267,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.25,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://kyc-update-india.example/verify",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0268,எங்கள் VIP குழுவில் சேருங்கள்! ஒரு வாரத்தில் முதலீட்டை இரட்டிப்பாக்கலாம். உறுதியான லாபம். சேர: http://claim-prize-now.example/win,scam,Tamil,investment_scam,synthetic,claude_templates_v1,S15
+TA-0269,புதிய சாதனத்தில் உங்கள் கணக்கில் உள்நுழைவு நடந்தது. நீங்கள் இல்லை என்றால் ஆப்-ல் கடவுச்சொல்லை மாற்றவும். இணைப்பைத் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L27
+TA-0270,"IOB: உங்கள் கடன் தவணை ரூ.25,000 வரும் 15-Dec அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0271,"உங்கள் IOB கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.25,000 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://upd8-account.example/login",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0273,"SBI: உங்கள் கணக்கு XX5678-ல் ரூ.2,000 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.18,900.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0275,உங்கள் சிம் கார்டு KYC நிலுவையில் உள்ளது. 2 மணி நேரத்தில் இணைப்பு நிறுத்தப்படும். இப்போதே அழைக்கவும்: +91-9XXXXXXXXX,scam,Tamil,sim_block,synthetic,claude_templates_v1,S13
+TA-0278,"IOB: உங்கள் கிரெடிட் கார்டு பில் ரூ.3,500 உருவாக்கப்பட்டது. கடைசி தேதி 12-Dec. ஆப்-ல் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0279,Indian Bank: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0280,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.999 செலுத்தினால் கிடைக்கும்: +91-9XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0281,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.10,00,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://claim-prize-now.example/win",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0282,"உங்கள் ஆர்டருக்கான ரூ.3,500 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0283,"உங்கள் சம்பளம் ரூ.1,250 XX5678 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0284,"வருமான வரித் துறை: உங்களுக்கு ரூ.12,500 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://kyc-update-india.example/verify",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0285,"தவறுதலாக உங்கள் கணக்கிற்கு ரூ.25,000 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-7XXXXXXXXX",scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0287,"உங்கள் ஆர்டருக்கான ரூ.7,800 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0288,"Axis Bank: உங்கள் கணக்கு XX5678-ல் ரூ.2,000 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.5,670.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0289,254573 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0290,"உங்களுக்கு ரூ.1,00,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.2,999 செலுத்தவும்: http://bit-lnk.example/x7Kp",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0291,"உங்கள் ஆர்டருக்கான ரூ.25,000 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0292,"உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.2,000 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0294,உங்கள் சிலிண்டர் முன்பதிவு உறுதியானது. விநியோக எண் 899757113. 2-3 நாட்களில் வழங்கப்படும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L24
+TA-0298,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.25,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.1,499 செலுத்தவும்: http://upd8-account.example/login",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0299,உங்கள் மின் கட்டணம் ரூ.499 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 632424154. நன்றி.,legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TA-0300,"வருமான வரித் துறை: உங்களுக்கு ரூ.3,500 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. வங்கி விவரங்களைச் சமர்ப்பிக்க: http://rewards-india.example/claim",scam,Tamil,tax_refund,synthetic,claude_templates_v1,S17
+TA-0302,"உங்களுக்கு ரூ.499 கேஷ்பேக் காத்திருக்கிறது. பெற, UPI கோரிக்கையை ஏற்று உங்கள் PIN-ஐ உள்ளிடவும்.",scam,Tamil,upi_fraud,synthetic,claude_templates_v1,S12
+TA-0303,"Indian Bank: உங்கள் கணக்கு XX5678-ல் ரூ.25,000 வரவு வைக்கப்பட்டது. தற்போதைய இருப்பு ரூ.1,240.",legitimate,Tamil,none,synthetic,claude_templates_v1,L02
+TA-0305,"Indian Bank: உங்கள் கிரெடிட் கார்டு பில் ரூ.3,500 உருவாக்கப்பட்டது. கடைசி தேதி 5-Jan. ஆப்-ல் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0306,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.3,000 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.99 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-8XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0307,"மின் கட்டணம் ரூ.1,250 20-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0309,"உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.1,250 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0310,"அரசு கல்வி உதவித்தொகை ரூ.2,50,000 உங்களுக்கு அனுமதிக்கப்பட்டுள்ளது. பெற வங்கி எண் மற்றும் ATM PIN சமர்ப்பிக்கவும்: http://secure-bank-login.example/a1",scam,Tamil,scholarship_scam,synthetic,claude_templates_v1,S23
+TA-0311,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 544432. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0312,"மின் கட்டணம் ரூ.3,500 12-Dec-க்குள் செலுத்த வேண்டும். அதிகாரப்பூர்வ ஆப் அல்லது அலுவலகத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L16
+TA-0314,"SBI எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0316,உங்கள் சிம் கார்டு KYC நிலுவையில் உள்ளது. 2 மணி நேரத்தில் இணைப்பு நிறுத்தப்படும். இப்போதே அழைக்கவும்: +91-7XXXXXXXXX,scam,Tamil,sim_block,synthetic,claude_templates_v1,S13
+TA-0317,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 991251341 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0320,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.10,00,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.499 செலுத்தவும்: http://rewards-india.example/claim",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0321,"உங்கள் SBI கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.1,250 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://upd8-account.example/login",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0324,"உங்கள் சம்பளம் ரூ.2,000 XX1234 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0325,இலவச 3 மாத ரீசார்ஜ் சலுகை! இன்று மட்டும். உங்கள் எண்ணை உள்ளிட்டு PIN-ஐ உறுதிப்படுத்தவும்: http://bit-lnk.example/x7Kp,scam,Tamil,recharge_scam,synthetic,claude_templates_v1,S27
+TA-0326,"HDFC Bank எச்சரிக்கை: உங்கள் PIN, OTP, CVV ஆகியவற்றை யாரிடமும் பகிர வேண்டாம். சந்தேகம் இருந்தால் கார்டின் பின்புறம் உள்ள எண்ணை அழைக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L12
+TA-0329,"தவறுதலாக உங்கள் கணக்கிற்கு ரூ.2,000 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-7XXXXXXXXX",scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0330,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.2,000 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-9XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0331,Axis Bank: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0333,"உங்களுக்கு ரூ.50,000 கடன் உடனடி ஒப்புதல்! ஆவணங்கள் தேவையில்லை. முதலில் காப்பீட்டுக் கட்டணம் ரூ.199 செலுத்தவும்: http://secure-bank-login.example/a1",scam,Tamil,loan_fee,synthetic,claude_templates_v1,S11
+TA-0335,இலவச 3 மாத ரீசார்ஜ் சலுகை! இன்று மட்டும். உங்கள் எண்ணை உள்ளிட்டு PIN-ஐ உறுதிப்படுத்தவும்: http://rewards-india.example/claim,scam,Tamil,recharge_scam,synthetic,claude_templates_v1,S27
+TA-0336,"உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.25,000 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0338,"உங்கள் Canara Bank கிரெடிட் கார்டு ரிவார்டு புள்ளிகள் ரூ.3,500 இன்று காலாவதியாகும். இப்போதே பணமாக மாற்ற: http://upd8-account.example/login",scam,Tamil,reward_points,synthetic,claude_templates_v1,S16
+TA-0339,IOB: உங்கள் கிரெடிட் கார்டு பில் ரூ.499 உருவாக்கப்பட்டது. கடைசி தேதி 15-Dec. ஆப்-ல் செலுத்தலாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0340,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.499 செலுத்தினால் கிடைக்கும்: +91-8XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0341,உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.499 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0342,"HDFC Bank: உங்கள் கடன் தவணை ரூ.12,500 வரும் 5-Jan அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0343,"போக்குவரத்து விதிமீறல் அபராதம் ரூ.25,000 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0345,ICICI Bank: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0348,எங்கள் VIP குழுவில் சேருங்கள்! ஒரு வாரத்தில் முதலீட்டை இரட்டிப்பாக்கலாம். உறுதியான லாபம். சேர: http://rewards-india.example/claim,scam,Tamil,investment_scam,synthetic,claude_templates_v1,S15
+TA-0349,"தவறுதலாக உங்கள் கணக்கிற்கு ரூ.12,500 அனுப்பிவிட்டேன். தயவுசெய்து திரும்ப அனுப்புங்கள்: +91-9XXXXXXXXX",scam,Tamil,wrong_transfer,synthetic,claude_templates_v1,S20
+TA-0350,"உங்கள் காப்பீட்டு முதிர்வுத் தொகை ரூ.10,00,000 தயாராக உள்ளது. பெற செயலாக்கக் கட்டணம் ரூ.199 செலுத்தவும்: http://claim-prize-now.example/win",scam,Tamil,insurance_scam,synthetic,claude_templates_v1,S30
+TA-0354,"உங்கள் ஆர்டருக்கான ரூ.12,500 பணத்தைத் திரும்பப் பெற, அனுப்பப்பட்ட 6 இலக்க OTP-ஐ எங்களுக்குப் பகிரவும்.",scam,Tamil,otp_request,synthetic,claude_templates_v1,S06
+TA-0355,உங்கள் சிலிண்டர் மானியம் நிறுத்தப்படும். ஆதார் இணைப்பை உறுதிசெய்ய இங்கே உள்ளிடவும்: http://kyc-update-india.example/verify,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S18
+TA-0356,622660 உங்கள் உள்நுழைவுக் குறியீடு. 10 நிமிடங்களில் காலாவதியாகும். நீங்கள் கேட்கவில்லை என்றால் இதைப் புறக்கணிக்கவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L04
+TA-0357,"அம்மா, என் எண் மாறிவிட்டது. அவசரமாக ரூ.12,500 அனுப்ப முடியுமா? இந்த UPI எண்ணுக்கு அனுப்பவும்: +91-7XXXXXXXXX",scam,Tamil,relative_emergency,synthetic,claude_templates_v1,S19
+TA-0358,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.1,500 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.499 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-8XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0361,HDFC Bank: உங்கள் KYC ஆவணங்களை அருகிலுள்ள கிளையில் நேரில் புதுப்பிக்கலாம். எந்த இணைப்பையும் திறக்க வேண்டாம்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L13
+TA-0364,உங்கள் ஆதார் எண் இன்று முடக்கப்படும். தவிர்க்க OTP மூலம் உறுதிப்படுத்தவும்: http://secure-bank-login.example/a1,scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S26
+TA-0365,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.1,499 செலுத்தினால் கிடைக்கும்: +91-8XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0366,"போக்குவரத்து விதிமீறல் அபராதம் ரூ.12,500 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0367,உங்கள் சிலிண்டர் மானியம் நிறுத்தப்படும். ஆதார் இணைப்பை உறுதிசெய்ய இங்கே உள்ளிடவும்: http://rewards-india.example/claim,scam,Tamil,subsidy_scam,synthetic,claude_templates_v1,S18
+TA-0371,"வாழ்த்துகள்! அதிர்ஷ்டக் குலுக்கலில் நீங்கள் ரூ.10,00,000 பரிசு வென்றுள்ளீர்கள். பரிசைப் பெற இன்றே இங்கே பதிவு செய்யுங்கள்: http://upd8-account.example/login",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S03
+TA-0372,"வணக்கம், நான் வெளிநாட்டிலிருந்து உங்களுக்கு விலையுயர்ந்த பரிசு அனுப்பியுள்ளேன். விமான நிலையக் கட்டணம் ரூ.499 செலுத்தினால் கிடைக்கும்: +91-9XXXXXXXXX",scam,Tamil,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TA-0374,"Indian Bank: உங்கள் கடன் தவணை ரூ.7,800 வரும் 5-Jan அன்று பற்று வைக்கப்படும். போதுமான இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L08
+TA-0376,உங்கள் வாடகை வாகன ஓட்டுநர் 5 நிமிடத்தில் வருவார். OTP 417248. பயணம் தொடங்கும்போது மட்டும் ஓட்டுநரிடம் சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L20
+TA-0377,"உங்கள் ஆர்டர் ரத்து செய்யப்பட்டதால் ரூ.7,800 5-7 வேலை நாட்களில் உங்கள் மூலக் கணக்கிற்குத் திரும்ப வரும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L22
+TA-0380,"உங்கள் சம்பளம் ரூ.1,250 XX9021 கணக்கில் வரவு வைக்கப்பட்டது.",legitimate,Tamil,none,synthetic,claude_templates_v1,L15
+TA-0381,"வீட்டிலிருந்தே வேலை! தினமும் ரூ.3,000 சம்பாதிக்கலாம். பதிவுக் கட்டணம் ரூ.2,999 மட்டும். WhatsApp-ல் தொடர்பு கொள்ளவும்: +91-7XXXXXXXXX",scam,Tamil,job_scam,synthetic,claude_templates_v1,S10
+TA-0382,"ICICI Bank: உங்கள் கிரெடிட் கார்டு பில் ரூ.1,250 உருவாக்கப்பட்டது. கடைசி தேதி 15-Dec. ஆப்-ல் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L21
+TA-0383,உங்கள் ஆர்டர் இன்று மாலை 6 மணிக்குள் டெலிவரி செய்யப்படும். டெலிவரி நபர் வரும்போது ஆர்டர் எண் 859696915 சொல்லவும்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L05
+TA-0384,TNEB அறிவிப்பு: நிலுவையில் உள்ள மின் கட்டணம் செலுத்தப்படாததால் இன்று இரவு 9.30 மணிக்கு உங்கள் மின் இணைப்பு துண்டிக்கப்படும். உடனே அழைக்கவும்: +91-8XXXXXXXXX,scam,Tamil,utility_threat,synthetic,claude_templates_v1,S07
+TA-0386,"போக்குவரத்து விதிமீறல் அபராதம் ரூ.1,250 உங்கள் வாகனத்திற்கு விதிக்கப்பட்டுள்ளது. அதிகாரப்பூர்வ அரசு இணையதளத்தில் அல்லது காவல் நிலையத்தில் செலுத்தலாம்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L30
+TA-0387,"உங்கள் மின் கட்டணம் ரூ.12,500 வெற்றிகரமாகச் செலுத்தப்பட்டது. ரசீது எண் 577590175. நன்றி.",legitimate,Tamil,none,synthetic,claude_templates_v1,L07
+TL-0001,398280 idhu unga Canara Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0003,Ungal cylinder booking confirm aayiduchu. Delivery code 933163735. 2-3 naatkalil deliver aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0004,"Unga current bill Rs.3,500 successfully pay aayiduchu. Receipt number 294667116. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0005,"Ungal sambalam Rs.12,500 XX1234 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0007,Ration card update: Aadhaar link pannalena unga ration niruththapadum. Ippove inaikka: http://rewards-india.example/claim,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S22
+TL-0008,Ungal order innaikku maalai 6 manikkulla deliver agum. Delivery person varumbodhu order number 190340438 sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0012,"Ungalukku Rs.50,000 loan instant approval! Documents thevai illa. Mudhalla insurance fee Rs.99 kattungaa: http://upd8-account.example/login",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0013,"Ungal order cancel aanadhaal Rs.7,800 5-7 working days-la ungal original account-ku thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0016,Ungal HDFC Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippave indha link-ah open pannunga: http://bit-lnk.example/x7Kp,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0017,"Arasu education scholarship Rs.5,00,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannungaa: http://claim-prize-now.example/win",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0018,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.2,50,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannungaa: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0019,"Ungalukku Rs.50,000 loan instant approval! Documents thevai ila. Mudhalla insurance fee Rs.1,499 kattunga: http://claim-prize-now.example/win",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0021,"Income Tax department: ungalukku Rs.3,500 tax refund sanction aagirukku. Bank details submit panna: http://rewards-india.example/claim",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0023,596575 idhu ungal Axis Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0024,"Ungal IOB credit card reward points Rs.25,000 innaiku expire aagum. Ippove cash-aa maatha: http://upd8-account.example/login",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0026,Unga cylinder subsidy niruththapadum. Aadhaar link-ah confirm panna inge enter pannunga: http://kyc-update-india.example/verify,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S18
+TL-0027,ICICI Bank: Ungal KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0029,"Unga current bill Rs.1,250 successfully pay aayiduchu. Receipt number 604223253. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0031,"Ungal sambalam Rs.1,250 XX9021 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0032,Ungal order innaikku maalai 6 manikkulla deliver aagum. Delivery person varumbodhu order number 991251341 solunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0033,"ICICI Bank: Unga credit card bill Rs.1,250 generate aagirukku. Kadaisi thedhi 5-Jan. App-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0037,"Traffic rule violation fine Rs.3,500 ungal vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0038,"SBI echcharikkai: Ungal PIN, OTP, CVV edhaiyum yaarkittayum share panna vendaam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0039,"ICICI Bank echcharikkai: Ungal PIN, OTP, CVV edhaiyum yaarkittayum share panna vendaam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0040,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.50,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannunga: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0041,"Thavaruthalaa ungal account-ku Rs.12,500 anuppiten. Dayavu senju thirumba anuppunga: +91-8XXXXXXXXX",scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0042,"Axis Bank: Ungal loan EMI Rs.25,000 varum 15-Dec anru debit aagum. Podhumaana balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0043,"Ungal Canara Bank credit card reward points Rs.3,500 innaiku expire aagum. Ippove cash-aa maatha: http://bit-lnk.example/x7Kp",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0046,"Veettulaye velai! Dhinamum Rs.1,500 sambaadhikkalaam. Registration fee Rs.1,499 mattum. WhatsApp-la contact pannunga: +91-9XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0048,"Ungalukku Rs.1,00,000 loan instant approval! Documents thevai illa. Mudhalla insurance fee Rs.99 katunga: http://kyc-update-india.example/verify",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0050,"Veettulaye velai! Dhinamum Rs.3,000 sambaadhikkalaam. Registration fee Rs.2,999 mattum. WhatsApp-la contact pannungaa: +91-7XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0051,"Ungal current bill Rs.7,800 successfully pay aayiduchu. Receipt number 584982544. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0054,Ungal Aadhaar number innaiku lock agum. Thavirkka OTP moolama confirm pannunga: http://bit-lnk.example/x7Kp,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S26
+TL-0057,Unga cylinder booking confirm aayiduchu. Delivery code 838663177. 2-3 naatkalil deliver aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0058,Free 3 month recharge offer! Inniku mattum. Ungal number-ai enter pannitu PIN-ah confirm panunga: http://claim-prize-now.example/win,scam,Tanglish,recharge_scam,synthetic,claude_templates_v1,S27
+TL-0059,"Current bill Rs.12,500 15-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0061,891135 idhu ungal login code. 10 nimishathula expire agum. Neenga ketkalena idha ignore panunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0062,"Arasu education scholarship Rs.10,00,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannunga: http://kyc-update-india.example/verify",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0063,"Income Tax department: ungalukku Rs.7,800 tax refund sanction aagirukku. Bank details submit panna: http://upd8-account.example/login",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0064,416724 idhu ungal Axis Bank transaction-ku OTP. Idhai yaarkittayum share panna vendam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0065,"Ungal order cancel aanadhaal Rs.3,500 5-7 working days-la ungal original account-ku thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0066,"Ungal Indian Bank credit card reward points Rs.3,500 innaiku expire aagum. Ippo cash-aa maatha: http://bit-lnk.example/x7Kp",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0068,"Ungalukku Rs.1,00,000 loan instant approval! Documents thevai illa. Mudhalla insurance fee Rs.499 kattunga: http://upd8-account.example/login",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0069,"Traffic rule violation fine Rs.12,500 unga vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0070,Ration card update: Aadhaar link pannalena ungal ration niruththapadum. Ippove inaikka: http://bit-lnk.example/x7Kp,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S22
+TL-0071,"IOB: Ungal loan EMI Rs.25,000 varum 15-Dec anru debit aagum. Podhumaana balance maintain pannungaa.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0073,Ungal cylinder booking confirm aayiduchu. Delivery code 775170166. 2-3 naatkalil deliver aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0075,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.1,499 kattinaa kidaikkum: +91-8XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0076,"Ungal insurance maturity amount Rs.10,00,000 ready-aa irukku. Petrukka processing fee Rs.199 kattunga: http://claim-prize-now.example/win",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0078,"Ungal SBI credit card reward points Rs.25,000 innaiku expire agum. Ippove cash-aa maatha: http://secure-bank-login.example/a1",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0079,Ration card update: Aadhaar link pannalena ungal ration niruththapadum. Ippove inaikka: http://claim-prize-now.example/win,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S22
+TL-0080,Ungal cab driver 5 nimishathula varuvaar. OTP 899441. Trip start aagum podhu mattum driver kitta sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0081,Deepavali vaazhthukkal! Engal kadaila naaalai mudhal 10% discount. Neril vaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L28
+TL-0082,"Thavaruthalaa unga account-ku Rs.12,500 anuppiten. Dayavu senju thirumba anuppunga: +91-9XXXXXXXXX",scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0083,"Unga Canara Bank credit card reward points Rs.3,500 innaikku expire aagum. Ippove cash-aa maatha: http://upd8-account.example/login",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0084,Ungal current bill Rs.499 successfully pay aayiduchu. Receipt number 632424154. Nandri.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0086,"Amma, en number maariduchu. Avasaramaa Rs.2,000 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-9XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0087,"HDFC Bank echcharikkai: Unga PIN, OTP, CVV edhaiyum yaarkittayum share panna vendaam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call panunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0089,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.999 kattinaa kidaikkum: +91-9XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0090,"Ungal SBI credit card reward points Rs.1,250 inniku expire aagum. Ippave cash-aa maatha: http://upd8-account.example/login",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0092,IOB: Unga KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0094,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.10,00,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannunga: http://claim-prize-now.example/win",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0097,"Unga insurance maturity amount Rs.25,000 ready-aa irukku. Petrukka processing fee Rs.99 kattungaa: http://kyc-update-india.example/verify",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0101,"Amma, en number maariduchu. Avasaramaa Rs.12,500 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-7XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0102,Ninaivoottal: naalai kaalai 10 manikku doctor-udan ungal appointment iruku. Maatha vendumna hospital-ah call pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L10
+TL-0103,"Unga order-ku Rs.2,000 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0104,"Ungal order-ku Rs.499 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0105,"Income Tax department: ungalukku Rs.1,250 tax refund sanction aagirukku. Bank details submit panna: http://kyc-update-india.example/verify",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0106,"Traffic rule violation fine Rs.2,000 ungal vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0107,799371 idhu ungal Indian Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0108,254573 idhu unga login code. 10 nimishathula expire aagum. Neenga ketkalena idha ignore pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0109,"Indian Bank: Ungal account XX5678-la Rs.25,000 credit aagirukku. Ippodhaiya balance Rs.1,240.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0110,Unga SIM card KYC pending-la irukkuu. 2 mani neraththula connection nindrudum. Ippove call pannunga: +91-9XXXXXXXXX,scam,Tanglish,sim_block,synthetic,claude_templates_v1,S13
+TL-0111,"Ungal sambalam Rs.12,500 XX5678 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0113,"Veettulaye velai! Dhinamum Rs.3,000 sambaadhikkalaam. Registration fee Rs.199 mattum. WhatsApp-la contact panunga: +91-8XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0115,"Unga sambalam Rs.1,250 XX4410 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0116,Ration card update: Aadhaar link pannalena unga ration niruththapadum. Ippove inaikka: http://secure-bank-login.example/a1,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S22
+TL-0117,793564 idhu unga Indian Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0118,Ungal order innaiku maalai 6 manikkulla deliver aagum. Delivery person varumbodhu order number 033419182 solunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0119,"Thavaruthalaa ungal account-ku Rs.1,250 anuppiten. Dayavu senju thirumba anuppunga: +91-9XXXXXXXXX",scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0122,SBI: Ungal KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0125,Ration card update: Aadhaar link pannalena unga ration niruththapadum. Ippove inaikka: http://kyc-update-india.example/verify,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S22
+TL-0126,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.1,499 kattinaa kidaikkum: +91-7XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0127,Cyber crime branch: ungal Aadhaar number illegal activity-la use aagirukku. Arrest-ah thavirkka udane indha number-ku call panunga: +91-9XXXXXXXXX,scam,Tanglish,authority_impersonation,synthetic,claude_templates_v1,S14
+TL-0128,"Ungal sambalam Rs.1,250 XX5678 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0129,"Ungalukku Rs.12,500 cashback kaathirukku. Petrukka UPI request-ah accept pannitu ungal PIN-ah enter pannungaa.",scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0130,"Ungalukku Rs.50,000 loan instant approval! Documents thevai illa. Mudhalla insurance fee Rs.199 kattunga: http://claim-prize-now.example/win",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0131,"SBI: Ungal account XX5678-la Rs.2,000 credit aagirukku. Ippodhaiya balance Rs.18,900.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0132,"Amma, en number maariduchu. Avasaramaa Rs.3,500 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-8XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0133,622444 idhu ungal Indian Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0134,Ungal order cancel aanadhaal Rs.499 5-7 working days-la ungal original account-ku thirumbi varum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0135,"Ungal current bill Rs.1,250 successfully pay aayiduchu. Receipt number 637454589. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0136,Ungal SIM card KYC pending-la irukku. 2 mani neraththula connection nindrudum. Ippave call pannunga: +91-7XXXXXXXXX,scam,Tanglish,sim_block,synthetic,claude_templates_v1,S13
+TL-0137,"Unga current bill Rs.12,500 successfully pay aayiduchu. Receipt number 577590175. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0138,Ungal HDFC Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippove indha link-ah open pannunga: http://upd8-account.example/login,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0139,"Ungalukku Rs.7,800 cashback kaathirukku. Petrukka UPI request-ah accept pannitu ungal PIN-ah enter pannunga.",scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0143,Indian Bank: Ungal KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0144,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.10,00,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannunga: http://upd8-account.example/login",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0145,"Ungal insurance maturity amount Rs.2,50,000 ready-aa irukku. Petrukka processing fee Rs.1,499 kattungaa: http://bit-lnk.example/x7Kp",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0149,"Canara Bank: Ungal account XX4410-la Rs.3,500 credit aagirukku. Ippodhaiya balance Rs.42,310.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0151,"Ungal Canara Bank credit card reward points Rs.1,250 innaiku expire agum. Ippove cash-aa maatha: http://bit-lnk.example/x7Kp",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0153,Ungal cylinder booking confirm aayiduchu. Delivery code 917798270. 2-3 naatkalil deliver agum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0154,"Veettulaye velai! Dhinamum Rs.3,000 sambaadhikkalaam. Registration fee Rs.99 mattum. WhatsApp-la contact pannunga: +91-8XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0155,"IOB: Ungal credit card bill Rs.3,500 generate aagirukku. Kadaisi thedhi 12-Dec. App-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0156,"Unga insurance maturity amount Rs.25,000 ready-aa irukku. Petrukka processing fee Rs.1,499 katunga: http://upd8-account.example/login",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0158,"Income Tax department: ungalukku Rs.3,500 tax refund sanction aagirukku. Bank details submit panna: http://kyc-update-india.example/verify",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0160,Ungal order innaiku maalai 6 manikkulla deliver agum. Delivery person varumbodhu order number 507236887 sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0162,"Ungal order cancel aanadhaal Rs.1,250 5-7 working days-la ungal original account-ku thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0163,Cyber crime branch: ungal Aadhaar number illegal activity-la use aagirukku. Arrest-ah thavirkka udane indha number-ku call pannunga: +91-8XXXXXXXXX,scam,Tanglish,authority_impersonation,synthetic,claude_templates_v1,S14
+TL-0164,Free 3 month recharge offer! Innaiku mattum. Ungal number-ai enter pannitu PIN-ah confirm pannunga: http://upd8-account.example/login,scam,Tanglish,recharge_scam,synthetic,claude_templates_v1,S27
+TL-0165,"Ungalukku Rs.1,00,000 loan instant approval! Documents thevai illa. Mudhalla insurance fee Rs.2,999 katunga: http://rewards-india.example/claim",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0166,Ungal order innaiku maalai 6 manikkulla deliver aagum. Delivery person varumbodhu order number 627828274 sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0167,"Amma, en number maariduchu. Avasaramaa Rs.7,800 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-9XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0168,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.199 kattinaa kidaikkum: +91-8XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0170,Ungal Aadhaar number innaiku lock aagum. Thavirkka OTP moolama confirm panunga: http://claim-prize-now.example/win,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S26
+TL-0172,Ungal Indian Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippove indha link-ah open pannunga: http://claim-prize-now.example/win,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0174,HDFC Bank: Unga loan EMI Rs.499 varum 15-Dec anru debit aagum. Podhumaana balance maintain pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0175,"Current bill Rs.3,500 15-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0176,"Ungal current bill Rs.12,500 successfully pay aayiduchu. Receipt number 206436110. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0178,Engal VIP group-la serunga! Oru vaarathula investment-ah double pannalaam. Guaranteed profit. Sera: http://claim-prize-now.example/win,scam,Tanglish,investment_scam,synthetic,claude_templates_v1,S15
+TL-0179,Ungal cylinder subsidy niruththapadum. Aadhaar link-ah confirm panna inge enter pannunga: http://secure-bank-login.example/a1,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S18
+TL-0180,"IOB: Ungal credit card bill Rs.25,000 generate aagirukku. Kadaisi thedhi 15-Dec. App-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0182,Canara Bank: Ungal KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0184,Ungal cab driver 5 nimishathula varuvaar. OTP 417248. Trip start agum podhu mattum driver kitta sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0186,"Ungal insurance maturity amount Rs.50,000 ready-aa iruku. Petrukka processing fee Rs.499 kattungaa: http://claim-prize-now.example/win",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0187,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.499 kattinaa kidaikkum: +91-9XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0188,"Income Tax department: ungalukku Rs.12,500 tax refund sanction aagirukku. Bank details submit panna: http://kyc-update-india.example/verify",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0189,Engal VIP group-la serunga! Oru vaarathula investment-ah double pannalaam. Guaranteed profit. Sera: http://bit-lnk.example/x7Kp,scam,Tanglish,investment_scam,synthetic,claude_templates_v1,S15
+TL-0191,"Current bill Rs.1,250 20-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0193,"IOB: Ungal account XX5678-la Rs.7,800 credit aagirukku. Ippodhaiya balance Rs.18,900.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0194,Engal VIP group-la serunga! Oru vaarathula investment-ah double pannalaam. Guaranteed profit. Sera: http://secure-bank-login.example/a1,scam,Tanglish,investment_scam,synthetic,claude_templates_v1,S15
+TL-0195,Unga cab driver 5 nimishathula varuvaar. OTP 574374. Trip start aagum podhu mattum driver kitta solunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0196,TNEB arivippu: nilaiyil ulla current bill kattaathathaala innaiku iravu 9.30-kku ungal current connection cut aagum. Udan call pannungaa: +91-7XXXXXXXXX,scam,Tanglish,utility_threat,synthetic,claude_templates_v1,S07
+TL-0197,Unga order innaikku maalai 6 manikkulla deliver aagum. Delivery person varumbodhu order number 074517133 sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0199,"Ungal current bill Rs.25,000 successfully pay aayiduchu. Receipt number 750017012. Nandri.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L07
+TL-0200,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.25,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register panunga: http://claim-prize-now.example/win",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0201,Engal VIP group-la serunga! Oru vaarathula investment-ah double pannalaam. Guaranteed profit. Sera: http://kyc-update-india.example/verify,scam,Tanglish,investment_scam,synthetic,claude_templates_v1,S15
+TL-0204,"Traffic rule violation fine Rs.7,800 ungal vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0206,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.499 kattinaa kidaikkum: +91-8XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0207,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.50,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannungaa: http://kyc-update-india.example/verify",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0208,"Ungalukku Rs.3,500 cashback kaathirukku. Petrukka UPI request-ah accept pannitu ungal PIN-ah enter pannunga.",scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0209,Ungal ICICI Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippove indha link-ah open pannunga: http://secure-bank-login.example/a1,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0210,Naalai maalai 5 manikku kovilukku pogalaama? Nee-yum varriya?,legitimate,Tanglish,none,synthetic,claude_templates_v1,L18
+TL-0211,Ungal Aadhaar number innaikku lock agum. Thavirkka OTP moolama confirm pannunga: http://rewards-india.example/claim,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S26
+TL-0213,Engal VIP group-la serunga! Oru vaarathula investment-ah double pannalaam. Guaranteed profit. Sera: http://upd8-account.example/login,scam,Tanglish,investment_scam,synthetic,claude_templates_v1,S15
+TL-0217,"Traffic rule violation fine Rs.25,000 unga vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0219,School arivippu: naalai parents meeting kaalai 9 manikku nadakkum. Ellarum kalandhukkonga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L17
+TL-0221,Ungal cab driver 5 nimishathula varuvaar. OTP 538758. Trip start aagum podhu mattum driver kitta sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0223,617979 idhu ungal login code. 10 nimishathula expire agum. Neenga ketkalena idha ignore panunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0224,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.25,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannunga: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0227,Free 3 month recharge offer! Innaiku mattum. Unga number-ai enter pannitu PIN-ah confirm pannunga: http://kyc-update-india.example/verify,scam,Tanglish,recharge_scam,synthetic,claude_templates_v1,S27
+TL-0228,"SBI: Ungal loan EMI Rs.25,000 varum 12-Dec anru debit aagum. Podhumaana balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0229,Free 3 month recharge offer! Inniku mattum. Unga number-ai enter pannitu PIN-ah confirm panunga: http://secure-bank-login.example/a1,scam,Tanglish,recharge_scam,synthetic,claude_templates_v1,S27
+TL-0230,"Unga order cancel aanadhaal Rs.12,500 5-7 working days-la ungal original account-ku thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0231,"Veettulaye velai! Dhinamum Rs.1,500 sambaadhikkalaam. Registration fee Rs.499 mattum. WhatsApp-la contact pannunga: +91-8XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0232,"Veettulaye velai! Dhinamum Rs.5,000 sambaadhikkalaam. Registration fee Rs.1,499 mattum. WhatsApp-la contact pannungaa: +91-8XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0234,TNEB arivippu: nilaiyil ulla current bill kattaathathaala inniku iravu 9.30-kku unga current connection cut aagum. Udane call pannunga: +91-8XXXXXXXXX,scam,Tanglish,utility_threat,synthetic,claude_templates_v1,S07
+TL-0235,"Axis Bank echcharikkai: Ungal PIN, OTP, CVV edhaiyum yaarkittayum share panna vendam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call panunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0237,Ungal Indian Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippo indha link-ah open pannunga: http://bit-lnk.example/x7Kp,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0240,Ungal indraiya daily 1.5GB data limit-la 90% use aayiduchu. Nalai renew aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L29
+TL-0241,"Ungal order cancel aanadhaal Rs.25,000 5-7 working days-la unga original account-ku thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0242,"Amma, en number maariduchu. Avasaramaa Rs.499 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-7XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0243,"Arasu education scholarship Rs.50,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannunga: http://secure-bank-login.example/a1",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0244,Ungal Aadhaar number innaiku lock agum. Thavirkka OTP moolama confirm pannungaa: http://secure-bank-login.example/a1,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S26
+TL-0245,"IOB echcharikkai: Ungal PIN, OTP, CVV edhaiyum yaarkittayum share panna vendaam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call panunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0246,"Income Tax department: ungalukku Rs.1,250 tax refund sanction aagirukku. Bank details submit panna: http://upd8-account.example/login",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0248,Axis Bank: Unga KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0251,"Ungalukku Rs.1,00,000 loan instant approval! Documents thevai illa. Mudhalla insurance fee Rs.2,999 kattungaa: http://bit-lnk.example/x7Kp",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0253,"Ungal order-ku Rs.25,000 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0254,"Current bill Rs.7,800 20-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0257,HDFC Bank: Ungal KYC documents-ah arugil ulla branch-la neril update pannalaam. Endha link-ayum open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L13
+TL-0258,Thavaruthalaa ungal account-ku Rs.499 anuppiten. Dayavu senju thirumba anuppunga: +91-8XXXXXXXXX,scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0261,Ungal cylinder subsidy niruththapadum. Aadhaar link-ah confirm panna inge enter pannunga: http://bit-lnk.example/x7Kp,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S18
+TL-0264,SBI: Ungal credit card bill Rs.499 generate aagirukku. Kadaisi thedhi 5-Jan. App-la kattalaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0265,"Income Tax department: ungalukku Rs.25,000 tax refund sanction aagirukku. Bank details submit panna: http://claim-prize-now.example/win",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0266,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.199 kattinaa kidaikkum: +91-9XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0268,"Ungalukku Rs.25,000 cashback kaathirukku. Petrukka UPI request-ah accept pannitu ungal PIN-ah enter pannunga.",scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0269,"Amma, en number maariduchu. Avasaramaa Rs.499 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-8XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0271,"SBI: Unga account XX1234-la Rs.2,000 credit aagirukku. Ippodhaiya balance Rs.1,240.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0272,"Ungal insurance maturity amount Rs.10,00,000 ready-aa irukku. Petrukka processing fee Rs.1,499 kattungaa: http://bit-lnk.example/x7Kp",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0273,Engal VIP group-la serunga! Oru vaarathula investment-ah double pannalaam. Guaranteed profit. Sera: http://rewards-india.example/claim,scam,Tanglish,investment_scam,synthetic,claude_templates_v1,S15
+TL-0274,"Vanakkam, naan veliyoorlendhu ungalukku vilai uyarndha parisu anuppirukken. Airport fee Rs.2,999 kattinaa kidaikkum: +91-7XXXXXXXXX",scam,Tanglish,gift_parcel_scam,synthetic,claude_templates_v1,S28
+TL-0276,Ungal cylinder subsidy niruththapadum. Aadhaar link-ah confirm panna inge enter pannungaa: http://claim-prize-now.example/win,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S18
+TL-0280,"Arasu education scholarship Rs.2,50,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannunga: http://bit-lnk.example/x7Kp",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0281,622660 idhu ungal login code. 10 nimishathula expire aagum. Neenga ketkalena idha ignore pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0282,Ungal order innaiku maalai 6 manikkulla deliver aagum. Delivery person varumbodhu order number 914858078 sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0285,982507 idhu ungal login code. 10 nimishathula expire aagum. Neenga ketkalena idha ignore pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0288,"Traffic rule violation fine Rs.1,250 ungal vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0289,"Indian Bank: Ungal loan EMI Rs.7,800 varum 5-Jan anru debit aagum. Podhumaana balance maintain pannungaa.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0292,"Arasu education scholarship Rs.50,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannunga: http://rewards-india.example/claim",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0293,"ICICI Bank: Unga credit card bill Rs.1,250 generate aagirukku. Kadaisi thedhi 15-Dec. App-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0294,"Thavaruthalaa ungal account-ku Rs.2,000 anuppiten. Dayavu senju thirumba anuppunga: +91-7XXXXXXXXX",scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0295,Ungal cylinder booking confirm aayiduchu. Delivery code 899757113. 2-3 naatkalil deliver aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0296,Free 3 month recharge offer! Innaiku mattum. Ungal number-ai enter pannitu PIN-ah confirm pannungaa: http://bit-lnk.example/x7Kp,scam,Tanglish,recharge_scam,synthetic,claude_templates_v1,S27
+TL-0297,"Arasu education scholarship Rs.2,50,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit panunga: http://secure-bank-login.example/a1",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0298,Ungal cab driver 5 nimishathula varuvaar. OTP 544432. Trip start agum podhu mattum driver kitta sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0299,"Ungal order-ku Rs.7,800 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0300,Pudhu device-la ungal account-la login nadandhirukku. Neenga illainaa app-la password-ah maathunga. Link-ah open panna vendaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L27
+TL-0301,"Unga sambalam Rs.2,000 XX5678 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0302,Ungal order innaiku maalai 6 manikkulla deliver aagum. Delivery person varumbodhu order number 859696915 solunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L05
+TL-0303,Ungal Aadhaar number innaiku lock agum. Thavirkka OTP moolama confirm panunga: http://upd8-account.example/login,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S26
+TL-0304,Ungal cab driver 5 nimishathula varuvaar. OTP 534655. Trip start aagum podhu mattum driver kitta solunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0306,"Indian Bank: Ungal credit card bill Rs.3,500 generate aagirukku. Kadaisi thedhi 5-Jan. App-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0307,"Axis Bank: Unga account XX5678-la Rs.2,000 credit aagirukku. Ippodhaiya balance Rs.5,670.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0308,"Indian Bank echcharikkai: Ungal PIN, OTP, CVV edhaiyum yaarkittayum share panna vendam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0309,593752 idhu unga ICICI Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0312,Ungal SIM card KYC pending-la irukku. 2 mani neraththula connection nindrudum. Ippave call panunga: +91-8XXXXXXXXX,scam,Tanglish,sim_block,synthetic,claude_templates_v1,S13
+TL-0313,"Current bill Rs.25,000 12-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0314,"Veettulaye velai! Dhinamum Rs.1,500 sambaadhikkalaam. Registration fee Rs.999 mattum. WhatsApp-la contact pannungaa: +91-8XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0316,"Ungal order cancel aanadhaal Rs.2,000 5-7 working days-la ungal original account-ku thirumbi varum.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L22
+TL-0319,610143 idhu ungal login code. 10 nimishathula expire aagum. Neenga ketkalena idha ignore pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0320,238282 idhu ungal login code. 10 nimishathula expire aagum. Neenga ketkalena idha ignore pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0322,Ungal Aadhaar number innaiku lock aagum. Thavirkka OTP moolama confirm pannunga: http://kyc-update-india.example/verify,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S26
+TL-0323,"Vaazhthukkal! Adhirshta kulukkalil neenga Rs.25,000 parisu jeichirukkeenga. Parisai petrukka indrae inge register pannunga: http://kyc-update-india.example/verify",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S03
+TL-0324,Ungal HDFC Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippove indha link-ah open pannunga: http://rewards-india.example/claim,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0325,"Ungalukku Rs.1,250 cashback kaathirukku. Petrukka UPI request-ah accept pannitu ungal PIN-ah enter pannungaa.",scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0326,HDFC Bank: Ungal loan EMI Rs.499 varum 20-Dec anru debit agum. Podhumaana balance maintain pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0327,"Veettulaye velai! Dhinamum Rs.3,000 sambaadhikkalaam. Registration fee Rs.999 mattum. WhatsApp-la contact pannungaa: +91-8XXXXXXXXX",scam,Tanglish,job_scam,synthetic,claude_templates_v1,S10
+TL-0328,Ungal cylinder booking confirm aayiduchu. Delivery code 287721753. 2-3 naatkalil deliver aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0329,"Current bill Rs.7,800 12-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0330,"Canara Bank: Unga account XX1234-la Rs.499 credit aagirukku. Ippodhaiya balance Rs.18,900.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0332,"Amma, en number maariduchu. Avasaramaa Rs.2,000 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-7XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0333,Ungal cylinder subsidy niruththapadum. Aadhaar link-ah confirm panna inge enter pannunga: http://rewards-india.example/claim,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S18
+TL-0334,"Arasu education scholarship Rs.25,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannunga: http://bit-lnk.example/x7Kp",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0336,IOB: Ungal credit card bill Rs.499 generate aagirukku. Kadaisi thedhi 15-Dec. App-la kattalaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0337,"Ungal order-ku Rs.1,250 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0338,"Ungalukku Rs.50,000 loan instant approval! Documents thevai ila. Mudhalla insurance fee Rs.199 kattungaa: http://secure-bank-login.example/a1",scam,Tanglish,loan_fee,synthetic,claude_templates_v1,S11
+TL-0339,"Current bill Rs.3,500 12-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
+TL-0340,"Thavaruthalaa ungal account-ku Rs.25,000 anuppiten. Dayavu senju thirumba anuppunga: +91-7XXXXXXXXX",scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0342,"Unga order-ku Rs.12,500 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0343,"Axis Bank: Unga loan EMI Rs.12,500 varum 20-Dec anru debit aagum. Podhumaana balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0345,Unga HDFC Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippo indha link-ah open panunga: http://secure-bank-login.example/a1,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0348,751401 idhu ungal login code. 10 nimishathula expire aagum. Neenga ketkalena idha ignore pannunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L04
+TL-0350,TNEB arivippu: nilaiyil ulla current bill kattaathathaala innaiku iravu 9.30-kku ungal current connection cut agum. Udanae call pannunga: +91-9XXXXXXXXX,scam,Tanglish,utility_threat,synthetic,claude_templates_v1,S07
+TL-0353,Ungal cylinder booking confirm aayiduchu. Delivery code 994883755. 2-3 naatkalil deliver agum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0354,"Ungal SBI credit card reward points Rs.3,500 innaiku expire aagum. Ippave cash-aa maatha: http://bit-lnk.example/x7Kp",scam,Tanglish,reward_points,synthetic,claude_templates_v1,S16
+TL-0355,Traffic rule violation fine Rs.499 unga vehicle-ku vidhikkapattirukku. Official arasu website-la allathu police station-la kattalaam.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L30
+TL-0356,"Amma, en number maariduchu. Avasaramaa Rs.25,000 anuppa mudiyuma? Indha UPI number-ku anuppunga: +91-9XXXXXXXXX",scam,Tanglish,relative_emergency,synthetic,claude_templates_v1,S19
+TL-0357,"Indian Bank: Ungal credit card bill Rs.2,000 generate aagirukku. Kadaisi thedhi 15-Dec. App-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L21
+TL-0358,Ungal cylinder subsidy niruththapadum. Aadhaar link-ah confirm panna inge enter pannunga: http://upd8-account.example/login,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S18
+TL-0360,Ungal ICICI Bank bank account 24 mani neraththula seyalizhakkum. PAN number-ai verify panna ippove indha link-ah open pannungaa: http://bit-lnk.example/x7Kp,scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S02
+TL-0361,Cyber crime branch: ungal Aadhaar number illegal activity-la use aagirukku. Arrest-ah thavirkka udanae indha number-ku call pannunga: +91-7XXXXXXXXX,scam,Tanglish,authority_impersonation,synthetic,claude_templates_v1,S14
+TL-0362,"Ungalukku Rs.2,000 cashback kaathirukku. Petrukka UPI request-ah accept pannitu unga PIN-ah enter pannunga.",scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0363,"Ungal insurance maturity amount Rs.10,00,000 ready-aa irukku. Petrukka processing fee Rs.499 kattungaa: http://rewards-india.example/claim",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0364,464715 idhu ungal Axis Bank transaction-ku OTP. Idhai yaarkittayum share panna vendaam. Bank staff eppavum OTP kekka maattaanga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L03
+TL-0365,"HDFC Bank: Ungal loan EMI Rs.12,500 varum 5-Jan anru debit aagum. Podhumaana balance maintain panunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L08
+TL-0367,Free 3 month recharge offer! Innaiku mattum. Ungal number-ai enter pannitu PIN-ah confirm pannungaa: http://rewards-india.example/claim,scam,Tanglish,recharge_scam,synthetic,claude_templates_v1,S27
+TL-0368,"SBI: Ungal account XX9021-la Rs.25,000 credit aagirukku. Ippodhaiya balance Rs.42,310.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L02
+TL-0369,"Thavaruthalaa unga account-ku Rs.25,000 anuppiten. Dayavu senju thirumba anuppunga: +91-9XXXXXXXXX",scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0371,Ungal cab driver 5 nimishathula varuvaar. OTP 074466. Trip start aagum podhu mattum driver kitta sollunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0372,"Ungal sambalam Rs.3,500 XX4410 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0373,Thavaruthalaa unga account-ku Rs.499 anuppiten. Dayavu senju thirumba anuppunga: +91-7XXXXXXXXX,scam,Tanglish,wrong_transfer,synthetic,claude_templates_v1,S20
+TL-0374,Unga cylinder booking confirm aayiduchu. Delivery code 488510272. 2-3 naatkalil deliver aagum.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L24
+TL-0375,Ration card update: Aadhaar link pannalena ungal ration niruththapadum. Ippove inaikka: http://upd8-account.example/login,scam,Tanglish,subsidy_scam,synthetic,claude_templates_v1,S22
+TL-0376,Ungal cab driver 5 nimishathula varuvaar. OTP 099917. Trip start agum podhu mattum driver kitta solunga.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L20
+TL-0378,"Arasu education scholarship Rs.2,50,000 ungalukku sanction aagirukku. Petrukka bank number matrum ATM PIN submit pannunga: http://kyc-update-india.example/verify",scam,Tanglish,scholarship_scam,synthetic,claude_templates_v1,S23
+TL-0379,"Income Tax department: ungalukku Rs.3,500 tax refund sanction aagirukku. Bank details submit panna: http://bit-lnk.example/x7Kp",scam,Tanglish,tax_refund,synthetic,claude_templates_v1,S17
+TL-0381,Ungalukku Rs.499 cashback kaathirukku. Petrukka UPI request-ah accept pannitu ungal PIN-ah enter panunga.,scam,Tanglish,upi_fraud,synthetic,claude_templates_v1,S12
+TL-0382,"Ungal order-ku Rs.3,500 refund petrukka, anuppina 6 digit OTP-ai engalukku share pannunga.",scam,Tanglish,otp_request,synthetic,claude_templates_v1,S06
+TL-0384,"Ungal insurance maturity amount Rs.10,00,000 ready-aa irukku. Petrukka processing fee Rs.999 katunga: http://secure-bank-login.example/a1",scam,Tanglish,insurance_scam,synthetic,claude_templates_v1,S30
+TL-0385,"Canara Bank echcharikkai: Ungal PIN, OTP, CVV edhaiyum yaarkittayum share panna vendam. Sandhegam irundhaa card-oda pinnaadi irukkira number-ku call pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L12
+TL-0386,"Ungal sambalam Rs.2,000 XX1234 account-la credit aagirukku.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L15
+TL-0387,"Current bill Rs.12,500 20-Dec-kkulla katta vendum. Official app allathu office-la kattalaam.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L16
