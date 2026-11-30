@@ -1,0 +1,113 @@
+﻿message_id,message_text,label,language_group,scam_type,source_type,source_reference,variant_group_id
+TA-0001,"உங்கள் மொபைல் எண் ரூ.25,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.499 செலுத்தவும்: http://secure-bank-login.example/a1",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0020,"தீபாவளி சிறப்புப் பரிசு! ரூ.50,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://kyc-update-india.example/verify",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0028,"IOB: உங்கள் கணக்கு எண் XX4410-ல் இருந்து ரூ.1,250 பற்று வைக்கப்பட்டது. இருப்பு ரூ.5,670.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0036,"உங்கள் மொபைல் எண் ரூ.2,50,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.1,499 செலுத்தவும்: http://secure-bank-login.example/a1",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0039,"Indian Bank: உங்கள் கணக்கு XX4410-ல் இருப்பு ரூ.5,670 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0042,உங்கள் ICICI Bank ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://rewards-india.example/claim. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0050,"HDFC Bank: உங்கள் கணக்கு எண் XX9021-ல் இருந்து ரூ.7,800 பற்று வைக்கப்பட்டது. இருப்பு ரூ.1,240.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0051,"அம்மா, நான் ஊருக்கு வந்து சேர்ந்துவிட்டேன். கவலைப்படாதீர்கள். இரவு பேசுகிறேன்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L19
+TA-0053,"தீபாவளி சிறப்புப் பரிசு! ரூ.2,50,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://bit-lnk.example/x7Kp",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0058,"உங்கள் மொபைல் எண் ரூ.10,00,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.99 செலுத்தவும்: http://claim-prize-now.example/win",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0064,"தீபாவளி சிறப்புப் பரிசு! ரூ.25,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://kyc-update-india.example/verify",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0065,"ICICI Bank: உங்கள் கணக்கு XX9021-ல் இருப்பு ரூ.42,310 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0066,"உங்கள் மொபைல் எண் ரூ.2,50,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.99 செலுத்தவும்: http://kyc-update-india.example/verify",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0105,"தீபாவளி சிறப்புப் பரிசு! ரூ.2,50,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0113,"HDFC Bank: உங்கள் கணக்கு XX1234-ல் இருப்பு ரூ.18,900 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0115,"தீபாவளி சிறப்புப் பரிசு! ரூ.10,00,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://bit-lnk.example/x7Kp",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0118,"Canara Bank: உங்கள் கணக்கு XX9021-ல் இருப்பு ரூ.5,670 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0120,"அன்புள்ள வாடிக்கையாளரே, உங்கள் HDFC Bank கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://claim-prize-now.example/win",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0127,"அன்புள்ள வாடிக்கையாளரே, உங்கள் IOB கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://claim-prize-now.example/win",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0136,உங்கள் Axis Bank ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://bit-lnk.example/x7Kp. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0137,"தீபாவளி சிறப்புப் பரிசு! ரூ.50,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://secure-bank-login.example/a1",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0145,"உங்கள் மொபைல் எண் ரூ.25,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.499 செலுத்தவும்: http://bit-lnk.example/x7Kp",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0170,"உங்கள் ரீசார்ஜ் ரூ.1,250 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TA-0185,"தீபாவளி சிறப்புப் பரிசு! ரூ.50,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://claim-prize-now.example/win",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0191,"அன்புள்ள வாடிக்கையாளரே, உங்கள் SBI கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://secure-bank-login.example/a1",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0201,உங்கள் Axis Bank ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://rewards-india.example/claim. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0202,"Axis Bank: உங்கள் கணக்கு XX4410-ல் இருப்பு ரூ.42,310 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0212,"உங்கள் ரீசார்ஜ் ரூ.25,000 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TA-0218,"உங்கள் மொபைல் எண் ரூ.5,00,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.99 செலுத்தவும்: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0223,"அன்புள்ள வாடிக்கையாளரே, உங்கள் Indian Bank கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://rewards-india.example/claim",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0236,உங்கள் IOB ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://rewards-india.example/claim. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0240,உங்கள் IOB ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://upd8-account.example/login. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0250,"உங்கள் ரீசார்ஜ் ரூ.7,800 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TA-0259,"IOB: உங்கள் கணக்கு XX9021-ல் இருப்பு ரூ.1,240 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0272,"அன்புள்ள வாடிக்கையாளரே, உங்கள் ICICI Bank கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://kyc-update-india.example/verify",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0276,"உங்கள் மொபைல் எண் ரூ.5,00,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.2,999 செலுத்தவும்: http://upd8-account.example/login",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0277,உங்கள் Indian Bank ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://bit-lnk.example/x7Kp. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0295,"உங்கள் மொபைல் எண் ரூ.10,00,000 லக்கி டிரா-வில் தேர்வாகியுள்ளது. பரிசுத் தொகையைப் பெற செயலாக்கக் கட்டணம் ரூ.199 செலுத்தவும்: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S04
+TA-0315,"Indian Bank: உங்கள் கணக்கு XX1234-ல் இருப்பு ரூ.42,310 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0323,உங்கள் ICICI Bank ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://claim-prize-now.example/win. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0327,"IOB: உங்கள் கணக்கு எண் XX1234-ல் இருந்து ரூ.3,500 பற்று வைக்கப்பட்டது. இருப்பு ரூ.5,670.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0328,உங்கள் ரீசார்ஜ் ரூ.499 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.,legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TA-0332,"IOB: உங்கள் கணக்கு எண் XX9021-ல் இருந்து ரூ.7,800 பற்று வைக்கப்பட்டது. இருப்பு ரூ.42,310.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0337,"தீபாவளி சிறப்புப் பரிசு! ரூ.50,000 மதிப்புள்ள கிஃப்ட் வவுச்சர் இலவசம். இப்போதே பெற: http://rewards-india.example/claim",scam,Tamil,prize_scam,synthetic,claude_templates_v1,S24
+TA-0344,"HDFC Bank: உங்கள் கணக்கு XX9021-ல் இருப்பு ரூ.1,240 மட்டுமே உள்ளது. குறைந்தபட்ச இருப்பைப் பராமரிக்கவும்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L26
+TA-0346,"அன்புள்ள வாடிக்கையாளரே, உங்கள் Canara Bank கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://claim-prize-now.example/win",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0347,"அன்புள்ள வாடிக்கையாளரே, உங்கள் Canara Bank கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://rewards-india.example/claim",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0353,உங்கள் ICICI Bank ரிவார்டு புள்ளிகளைப் பெற இந்த ஆப்-ஐ நிறுவவும்: http://upd8-account.example/login. நிறுவிய பின் அனுமதிகளை ஏற்கவும்.,scam,Tamil,fake_app,synthetic,claude_templates_v1,S21
+TA-0359,"Axis Bank: உங்கள் கணக்கு எண் XX5678-ல் இருந்து ரூ.499 பற்று வைக்கப்பட்டது. இருப்பு ரூ.1,240.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0368,"Axis Bank: உங்கள் கணக்கு எண் XX5678-ல் இருந்து ரூ.2,000 பற்று வைக்கப்பட்டது. இருப்பு ரூ.42,310.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0369,"உங்கள் ரீசார்ஜ் ரூ.2,000 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TA-0373,"Canara Bank: உங்கள் கணக்கு எண் XX4410-ல் இருந்து ரூ.1,250 பற்று வைக்கப்பட்டது. இருப்பு ரூ.5,670.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0375,"HDFC Bank: உங்கள் கணக்கு எண் XX4410-ல் இருந்து ரூ.3,500 பற்று வைக்கப்பட்டது. இருப்பு ரூ.42,310.",legitimate,Tamil,none,synthetic,claude_templates_v1,L01
+TA-0378,"அன்புள்ள வாடிக்கையாளரே, உங்கள் Indian Bank கணக்கின் KYC புதுப்பிக்கப்படவில்லை. இன்று இரவுக்குள் புதுப்பிக்காவிட்டால் கணக்கு முடக்கப்படும். உடனே புதுப்பிக்க: http://kyc-update-india.example/verify",scam,Tamil,fake_kyc,synthetic,claude_templates_v1,S01
+TA-0379,"உங்கள் ரீசார்ஜ் ரூ.12,500 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TA-0388,"உங்கள் ரீசார்ஜ் ரூ.3,500 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_templates_v1,L09
+TL-0006,"Anbulla vaadikkaiyaalarae, unga SBI account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block agum. Udanae update panna: http://secure-bank-login.example/a1",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0009,"Deepavali special gift! Rs.50,000 value gift voucher free. Ippove petrukka: http://kyc-update-india.example/verify",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0011,Ungal IOB reward points petrukka indha app-ah install pannunga: http://rewards-india.example/claim. Install panna aprom permissions-ah accept pannunga.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0015,"Unga mobile number Rs.5,00,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.2,999 kattungaa: http://upd8-account.example/login",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0025,Ungal ICICI Bank reward points petrukka indha app-ah install pannunga: http://claim-prize-now.example/win. Install panna aprom permissions-ah accept pannungaa.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0028,"Anbulla vaadikkaiyaalarae, ungal Indian Bank account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block aagum. Udanae update panna: http://rewards-india.example/claim",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0030,"Unga mobile number Rs.2,50,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.99 kattunga: http://kyc-update-india.example/verify",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0052,"Deepavali special gift! Rs.10,00,000 value gift voucher free. Ippove petrukka: http://bit-lnk.example/x7Kp",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0053,"Anbulla vaadikkaiyaalarae, ungal IOB account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block aagum. Udanae update panna: http://claim-prize-now.example/win",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0056,"IOB: Ungal account XX9021-la balance Rs.1,240 mattum dhaan irukku. Minimum balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0072,Ungal Axis Bank reward points petrukka indha app-ah install pannunga: http://bit-lnk.example/x7Kp. Install panna aprom permissions-ah accept panunga.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0074,"Axis Bank: Unga account XX5678-la irundhu Rs.499 debit aagirukku. Balance Rs.1,240.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0077,Ungal Axis Bank reward points petrukka indha app-ah install panunga: http://rewards-india.example/claim. Install panna aprom permissions-ah accept pannunga.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0085,"Deepavali special gift! Rs.25,000 value gift voucher free. Ippove petrukka: http://kyc-update-india.example/verify",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0095,"Amma, naan ooru vandhu sernthuten. Kavalai padaadheenga. Iravu pesuren.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L19
+TL-0099,"Deepavali special gift! Rs.2,50,000 value gift voucher free. Ippove petrukka: http://bit-lnk.example/x7Kp",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0112,"IOB: Unga account XX4410-la irundhu Rs.1,250 debit aagirukku. Balance Rs.5,670.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0121,"Axis Bank: Ungal account XX4410-la balance Rs.42,310 mattum dhaan irukku. Minimum balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0140,"Unga recharge Rs.7,800 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0141,"HDFC Bank: Ungal account XX9021-la irundhu Rs.7,800 debit aagirukku. Balance Rs.1,240.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0147,"Ungal recharge Rs.2,000 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0152,"Ungal mobile number Rs.25,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.499 kattunga: http://bit-lnk.example/x7Kp",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0161,"Axis Bank: Ungal account XX5678-la irundhu Rs.2,000 debit aagirukku. Balance Rs.42,310.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0171,Ungal IOB reward points petrukka indha app-ah install pannunga: http://upd8-account.example/login. Install panna aprom permissions-ah accept pannungaa.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0173,"Deepavali special gift! Rs.50,000 value gift voucher free. Ippave petrukka: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0183,"Ungal mobile number Rs.25,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.499 katunga: http://secure-bank-login.example/a1",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0192,"Ungal mobile number Rs.10,00,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.99 kattunga: http://claim-prize-now.example/win",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0203,"HDFC Bank: Ungal account XX9021-la balance Rs.1,240 mattum dhaan irukku. Minimum balance maintain pannungaa.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0212,"Unga recharge Rs.25,000 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0214,"Indian Bank: Ungal account XX1234-la balance Rs.42,310 mattum dhaan irukku. Minimum balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0222,Ungal recharge Rs.499 successfully mudinjuchu. Validity 28 naatkal.,legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0226,"Anbulla vaadikkaiyaalarae, ungal Canara Bank account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block agum. Udanae update panna: http://rewards-india.example/claim",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0233,"Ungal mobile number Rs.10,00,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.199 kattunga: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0236,"ICICI Bank: Ungal account XX9021-la balance Rs.42,310 mattum dhaan irukku. Minimum balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0249,"Deepavali special gift! Rs.50,000 value gift voucher free. Ippave petrukka: http://secure-bank-login.example/a1",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0250,"Unga mobile number Rs.2,50,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.1,499 kattungaa: http://secure-bank-login.example/a1",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0255,"IOB: Ungal account XX9021-la irundhu Rs.7,800 debit aagirukku. Balance Rs.42,310.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0256,"Ungal recharge Rs.3,500 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0259,"HDFC Bank: Ungal account XX1234-la balance Rs.18,900 mattum dhaan irukku. Minimum balance maintain pannungaa.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0262,"IOB: Unga account XX1234-la irundhu Rs.3,500 debit aagirukku. Balance Rs.5,670.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0267,"Indian Bank: Ungal account XX4410-la balance Rs.5,670 mattum dhaan irukku. Minimum balance maintain panunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0275,"Anbulla vaadikkaiyaalarae, ungal Canara Bank account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block agum. Udanae update panna: http://claim-prize-now.example/win",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0277,"Canara Bank: Unga account XX9021-la balance Rs.5,670 mattum dhaan irukku. Minimum balance maintain pannunga.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L26
+TL-0278,"HDFC Bank: Ungal account XX4410-la irundhu Rs.3,500 debit aagirukku. Balance Rs.42,310.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
+TL-0283,"Anbulla vaadikkaiyaalarae, ungal HDFC Bank account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block aagum. Udanae update panna: http://claim-prize-now.example/win",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0286,Ungal Indian Bank reward points petrukka indha app-ah install pannunga: http://bit-lnk.example/x7Kp. Install panna aprom permissions-ah accept panunga.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0290,"Anbulla vaadikkaiyaalarae, ungal Indian Bank account-oda KYC update aagala. Innaiku iravukkulla update pannalena account block aagum. Udan update panna: http://kyc-update-india.example/verify",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0291,"Anbulla vaadikkaiyaalarae, ungal ICICI Bank account-oda KYC update aagala. Inniku iravukkulla update pannalena account block aagum. Udanae update panna: http://kyc-update-india.example/verify",scam,Tanglish,fake_kyc,synthetic,claude_templates_v1,S01
+TL-0305,"Ungal recharge Rs.1,250 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0317,Ungal ICICI Bank reward points petrukka indha app-ah install panunga: http://rewards-india.example/claim. Install panna aprom permissions-ah accept pannunga.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0318,"Ungal recharge Rs.12,500 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L09
+TL-0321,"Deepavali special gift! Rs.2,50,000 value gift voucher free. Ippove petrukka: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0331,Ungal ICICI Bank reward points petrukka indha app-ah install pannunga: http://upd8-account.example/login. Install panna aprom permissions-ah accept pannunga.,scam,Tanglish,fake_app,synthetic,claude_templates_v1,S21
+TL-0346,"Ungal mobile number Rs.5,00,000 lucky draw-la select aagirukku. Parisu thogaiya petrukka processing fee Rs.99 kattunga: http://rewards-india.example/claim",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S04
+TL-0377,"Deepavali special gift! Rs.50,000 value gift voucher free. Ippove petrukka: http://claim-prize-now.example/win",scam,Tanglish,prize_scam,synthetic,claude_templates_v1,S24
+TL-0388,"Canara Bank: Unga account XX4410-la irundhu Rs.1,250 debit aagirukku. Balance Rs.5,670.",legitimate,Tanglish,none,synthetic,claude_templates_v1,L01
