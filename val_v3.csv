@@ -1,0 +1,193 @@
+﻿message_id,message_text,label,language_group,scam_type,source_type,source_reference,variant_group_id
+V3V-0001,உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://update.gov.example/O7cqd தாமதித்தால் வாய்ப்பை இழப்பீர்கள்.,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0002,உங்கள் பிளான் 15-Dec அன்று முடிவடையும். நன்றி.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0003,"Share market tips free, 100% guaranteed. Sera inge click pannungaa: http://verify-claim.example/DOCOy Inniku seiyalena kadumaiyaana nadavadikkai edukkapadum.",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0004,Ungal tax refund pending-la irukku. Petrukka ungal bank details-ai submit pannungaa: http://gov.kyc.example/w3wDe Idha yaarkittayum solla vendaam.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0005,Engal VIP group-la serunga! WhatsApp-la contact pannunga: 7XXXXXXXXX Thaamadhicha vaaippu miss aagidum.,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0006,உங்கள் இணைப்பு நிறுத்தப்பட உள்ளது. இப்போதே இந்த எண்ணை அழைக்கவும்: +91-9XXXXXXXXX இன்றே கடைசி நாள்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0007,ungal sim card kyc pending-la iruku. kyc mudikka inge click pannunga: http://claim-kyc.example/9rj7p,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0008,ungal mobile number 2 mani neraththula block aagum. ippove indha number-ku call pannungaa: +91 8xxxxxxxxx idhu 2 mani neraththula expire aagidum!,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0009,தீபாவளி வாழ்த்துகள்! எங்கள் கடையில் நாளை முதல் 10% தள்ளுபடி. நேரில் வருகை தரவும்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0010,Pls ungal plan 10-Jan anru mudiyum. Validity 28 naatkal.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0011,Unga bus payanam 5-Jan anru iravu 9 manikku. Ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0012,உங்கள்  ரயில் டிக்கெட் உறுதி செய்யப்பட்டது. PNR 581433801.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0013,உங்கள் சிம் கார்டு KYC நிலுவையில் உள்ளது. உங்கள் ஆதார் விவரங்களுடன் பதிலளிக்கவும். இது 2 மணி நேரத்தில் காலாவதியாகும்!,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0014,உங்கள் இணைப்பு நிறுத்தப்பட உள்ளது. உங்கள் ஆதார் விவரங்களுடன் பதிலளிக்கவும்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0015,"பங்குச் சந்தை டிப்ஸ் இலவசம், 100% உறுதி. சேர இங்கே கிளிக் செய்யவும்: http://reward.reward.example/FoP2G!!",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0016,உங்கள் இணைப்பு நிறுத்தப்பட உள்ளது. KYC முடிக்க இங்கே கிளிக் செய்யவும்: http://india-gov.example/6DXkK தாமதித்தால் வாய்ப்பை இழப்பீர்கள்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0017,Ungal bus payanam 15-Dec anru iravu 9 manikku. Ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0018,பள்ளி அறிவிப்பு: நாளை விடுமுறை. நன்றி.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0019,"வருமான  வரித் துறை: உங்களுக்கு Rs.12,500 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://update-bank.example/J8eMS",scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0020,Ungal tax refund pending-la irukku. Unga card details-ai inge enter pannunga: https://kycpay.example/oufQu Idha yaarkittayum solla vendaam.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0021,Engal pudhu branch thirappu vizha 10-Jan anru. Neril vaanga.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0022,உங்கள் பேருந்துப் பயணம் 15-Dec அன்று இரவு 9 மணிக்கு. PNR 7589163260.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0023,Ungal indraiya data limit-la 90% use aayiduchu. Nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0024,"Ungal recharge Rs 50,000 successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0025,income tax department: ungal tax refund pending-la irukku. petrukka ungal bank details-ai submit panunga: http://secure.claim.example/o4ldc innaiku seiyalena kadumaiyaana nadavadikkai edukkapadum.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0026,Deepavali vaazhthukkal! Engal kadaila naalai mudhal 10% discount. Neril vaanga.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0027,Pls crypto investment-la oru vaarathula double profit. Sera inge click panunga: https://updatebank.example/MjdZn Idha yaarkittayum solla vendam.,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0028,உங்கள்  மொபைல் எண் 2 மணி நேரத்தில் முடக்கப்படும். உங்கள் ஆதார் விவரங்களுடன் பதிலளிக்கவும்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0029,உங்கள் இணைப்பு நிறுத்தப்பட உள்ளது. KYC முடிக்க இங்கே கிளிக் செய்யவும்: http://update.claim.example/Nt7Ya இதை யாரிடமும் சொல்ல வேண்டாம்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0030,"Share market tips free, 100% guaranteed. WhatsApp-la contact pannunga: +91-9XXXXXXXXX",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0031,"உங்கள் ரீசார்ஜ் 50,000 rs வெற்றிகரமாக முடிந்தது. நன்றி.",legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0032,Ungal  mobile number 2 mani neraththula block aagum. Ippove indha number-ku call pannunga: +91 8XXXXXXXXX,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0033,உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: https://rewardgov.example/QwtHO இது 2 மணி நேரத்தில் காலாவதியாகும்,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0034,Ungal connection niruththa pogudhu. KYC mudikka inge click pannunga: https://carepay.example/yYf0l Idhu 2 mani neraththula expire aagidum!,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0035,உங்கள் பிளான் 12-Dec அன்று முடிவடையும். வேலிடிட்டி 28 நாட்கள்!!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0036,Unga mobile number 2 mani neraththula block aagum. KYC mudikka inge click panunga: http://india.pay.example/rVfne,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0037,உங்கள் ரயில் டிக்கெட் உறுதி செய்யப்பட்டது. டிக்கெட்டை ஆப்-ல் பார்க்கலாம்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0038,Ungalukku Rs.49 tax refund sanction aagirukku. Ungal card details-ai inge enter pannungaa: http://reward-tneb.example/jNoWu,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0039,Engal pudhu branch thirappu vizha 20-Dec anru. Nandri,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0040,Engal pudhu branch thirappu vizha 20-Dec anru. Ellarum varaverkkapadugireergal.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0041,"Ungalukku Rs.7,800/- tax refund sanction aagirukku. Ungal card details-ai inge enter pannungaa: http://claim-reward.example/iy2EW Idhu 2 mani neraththula expire aagidum!",scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0042,Pls income Tax department: Ungal tax refund pending-la irukku. Ungal card details-ai inge enter pannunga: http://claim.care.example/xqzqV Innaiku thaan last date.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0043,Deepavali vaazhthukkal! Engal kadaila naalai mudhal 10% discount. Nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0044,Engal VIP group-la serunga! Sera inge click pannunga: https://payverify.example/PbdgZ Udan act panunga!!,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0045,உங்கள்  வரி ரீஃபண்ட் நிலுவையில் உள்ளது. பெற உங்கள் வங்கி விவரங்களைச் சமர்ப்பிக்கவும்: http://secure-secure.example/vHHMr,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0046,ungal train ticket confirm aayiduchu. ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0047,எங்கள் புதிய கிளை திறப்பு விழா 20-Dec அன்று. அனைவரும் வரவேற்கப்படுகிறார்கள்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0048,உங்கள் ரீசார்ஜ் Rs 250 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0049,Ungal mobile number 2 mani neraththula block agum. KYC mudikka inge click pannungaa: http://claim-tneb.example/0Xa6i Idha yaarkittayum solla vendaam.,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0050,Ungal bus payanam 20-Dec anru iravu 9 manikku. PNR 2639646484.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0051,உங்கள் பிளான் 5-Jan அன்று முடிவடையும். வேலிடிட்டி 28 நாட்கள்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0052,Ungal plan 15-Dec anru mudiyum. Naalai renew aagum.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0053,Unga connection niruththa pogudhu. KYC mudikka inge click pannunga: http://reward-gov.example/Khnlz,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0054,"உங்கள் ரீசார்ஜ் ₹25,000 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0055,Ungal plan 10-Jan anru mudiyum. Validity 28 naatkal,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0056,ungal plan 10-jan anru mudiyum. nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0057,தீபாவளி வாழ்த்துகள்! எங்கள் கடையில் நாளை முதல் 10% தள்ளுபடி. நேரில் வருகை தரவும்,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0058,Deepavali vaazhthukkal! Engal kadaila nalai mudhal 10% discount. Neril vaanga.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0059,"பங்குச் சந்தை டிப்ஸ் இலவசம், 100% உறுதி. குறைந்தபட்சம் Rs.999 முதலீடு செய்யவும்: https://paybank.example/c5F98 இது 2 மணி நேரத்தில் காலாவதியாகும்!",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0060,Pls ungal mobile number 2 mani neraththula block aagum. KYC mudikka inge click pannunga: http://gov-verify.example/Bu7Bf,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0061,Ungal tax refund pending-la irukku. Petrukka unga bank details-ai submit pannunga: https://securebank.example/g1oR4 Idha yaarkittayum solla vendaam.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0062,உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. பெற உங்கள் வங்கி விவரங்களைச் சமர்ப்பிக்கவும்: http://claim.secure.example/WbBq8 இது 2 மணி நேரத்தில் காலாவதியாகும்!,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0063,உங்கள் பேருந்துப் பயணம் 15-Dec அன்று இரவு 9 மணிக்கு. டிக்கெட்டை ஆப்-ல் பார்க்கலாம்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0064,"Ungalukku ₹12,500 tax refund sanction aagirukku. Unga card details-ai inge enter pannunga: http://pay-gov.example/0KakI Idha yaarkittayum solla vendam!!",scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0065,எங்கள் VIP குழுவில் சேருங்கள்! சேர இங்கே கிளிக் செய்யவும்: http://india-gov.example/6QB8J உடனே செயல்படவும்!,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0066,Pls unga SIM card KYC pending-la iruku. KYC mudikka inge click pannunga: http://verify.pay.example/JfMfW,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0067,எங்கள் புதிய கிளை திறப்பு விழா 20-Dec அன்று. நன்றி.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0068,உங்கள் பேருந்துப் பயணம் 20-Dec அன்று இரவு 9 மணிக்கு. முன்பதிவு எண் 932820683. இனிய பயணம்!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0069,"Share market tips free, 100% guaranteed. Minimum Rs 99 invest panunga: https://securegov.example/S6jbp",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0070,"வருமான வரித் துறை: உங்களுக்கு ₹2,000 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://care-gov.example/Vz9kK உடனே செயல்படவும்!",scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0071,உங்கள் விமான முன்பதிவு உறுதியானது. முன்பதிவு எண் 357995679914. இனிய பயணம்!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0072,உங்கள்  பிளான் 15-Dec அன்று முடிவடையும். நாளை புதுப்பிக்கப்படும்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0073,Ungal tax refund pending-la iruku. Ungal card details-ai inge enter pannungaa: http://reward.india.example/xUTKv Idha yaarkittayum solla vendaam.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0074,Unga tax refund pending-la irukku. Unga card details-ai inge enter panunga: http://pay.kyc.example/m1Zua Idha yaarkittayum solla vendaam.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0075,உங்கள் பிளான் 5-Jan அன்று முடிவடையும். நாளை புதுப்பிக்கப்படும்,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0076,உங்கள் பேருந்துப் பயணம் 10-Jan அன்று இரவு 9 மணிக்கு. PNR 8096900415.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0077,"Share market tips free, 100% guaranteed. Minimum Rs 2,999 invest pannunga: http://pay.kyc.example/w7w9M Innaiku thaan last date.",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0078,Ungal SIM card KYC pending-la irukku. Ippove indha number-ku call pannunga: +91-9XXXXXXXXX,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0079,உங்கள் மொபைல் எண் 2 மணி நேரத்தில் முடக்கப்படும். KYC முடிக்க இங்கே கிளிக் செய்யவும்: http://bank-update.example/UuwXp,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0080,Crypto investment-la oru vaarathula double profit. Minimum Rs.49 invest pannunga: http://verify-update.example/StnYQ,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0081,உங்கள் ரயில் டிக்கெட் உறுதி செய்யப்பட்டது. முன்பதிவு எண் 138816070. இனிய பயணம்!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0082,தீபாவளி வாழ்த்துகள்! எங்கள் கடையில் நாளை முதல் 10% தள்ளுபடி. நன்றி.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0083,எங்கள் புதிய கிளை திறப்பு விழா 15-Dec அன்று. நேரில் வருகை தரவும்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0084,"Share market tips free, 100% guaranteed. Sera inge click pannungaa: https://banktneb.example/vFbMq Idhu 2 mani neraththula expire aagidum!!",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0085,"பங்குச் சந்தை டிப்ஸ் இலவசம், 100% உறுதி. சேர இங்கே கிளிக் செய்யவும்: https://indiaverify.example/X8SmU",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0086,Unga train ticket confirm aayiduchu. Booking number 291310375577. Iniya payanam!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0087,பள்ளி அறிவிப்பு: நாளை விடுமுறை. அனைவரும் வரவேற்கப்படுகிறார்கள்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0088,"வருமான  வரித் துறை: உங்களுக்கு ரூ.25,000 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://verify-claim.example/0AnSJ உடனே செயல்படவும்!",scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0089,"உங்கள் ரீசார்ஜ் ரூ.7,800 வெற்றிகரமாக முடிந்தது. வேலிடிட்டி 28 நாட்கள்.",legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0090,School arivippu: nalai leave. Nandri,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0091,உங்களுக்கு ரூ.499 வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: https://rewardbank.example/iTm7d உடனே செயல்படவும்!,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0092,"Share market tips free, 100% guaranteed. WhatsApp-la contact pannunga: +91 8XXXXXXXXX Thaamadhicha vaaippu miss aagidum.",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0093,எங்கள் புதிய கிளை திறப்பு விழா 10-Jan அன்று. நேரில் வருகை தரவும்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0094,Ungal bus payanam 10-Jan anru iravu 9 manikku. Booking number 414074032481. Iniya payanam!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0095,Crypto investment-la oru vaarathula double profit. Sera inge click pannungaa: http://secure.india.example/C2opw Idhu 2 mani neraththula expire aagidum!,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0096,Ungal recharge Rs.49 successfully mudinjuchu. Validity 28 naatkal.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0097,"உங்கள் ரீசார்ஜ் ரூ.50,000 வெற்றிகரமாக முடிந்தது. நன்றி!!",legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0098,உங்கள் மொபைல் எண் 2 மணி நேரத்தில் முடக்கப்படும். இப்போதே இந்த எண்ணை அழைக்கவும்: 7XXXXXXXXX,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0099,Ungal train ticket confirm aayiduchu. Ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0100,engal pudhu branch thirappu vizha 10-jan anru. nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0101,உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://claim.care.example/Ziw3s இன்றே கடைசி நாள்!!,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0102,கிரிப்டோ முதலீட்டில் ஒரு வாரத்தில் இரட்டிப்பு லாபம். சேர இங்கே கிளிக் செய்யவும்: http://update.tneb.example/m5t4C,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0103,"வருமான வரித் துறை: உங்களுக்கு Rs.12,500/- வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. பெற உங்கள் வங்கி விவரங்களைச் சமர்ப்பிக்கவும்: http://gov.pay.example/O5hEc தாமதித்தால் வாய்ப்பை இழப்பீர்கள்!!",scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0104,உங்கள் பிளான் 12-Dec அன்று முடிவடையும். வேலிடிட்டி 28 நாட்கள்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0105,Engal VIP group-la serunga! Sera inge click pannunga: http://kyc.secure.example/Dgiem,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0106,எங்கள் VIP குழுவில் சேருங்கள்! குறைந்தபட்சம் ரூ.199 முதலீடு செய்யவும்: https://claimclaim.example/yq8BB,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0107,"Ungal recharge 2,000 rs successfully mudinjuchu. Validity 28 naatkal.",legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0108,பள்ளி அறிவிப்பு: நாளை விடுமுறை. அனைவரும் வரவேற்கப்படுகிறார்கள்,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0109,உங்கள் இன்றைய டேட்டா வரம்பில் 90% பயன்படுத்தப்பட்டுள்ளது. நன்றி,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0110,உங்கள் பேருந்துப் பயணம் 5-Jan அன்று இரவு 9 மணிக்கு. முன்பதிவு எண் 874522011. இனிய பயணம்,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0111,Unga flight booking confirm aayiduchu. PNR 0686067932!!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0112,ungal bus payanam 15-dec anru iravu 9 manikku. ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0113,Ungal plan 5-Jan anru mudiyum. Nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0114,Ungalukku Rs.49/- tax refund sanction aagirukku. Petrukka ungal bank details-ai submit pannunga: http://claim-verify.example/maHqK,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0115,எங்கள் புதிய கிளை திறப்பு விழா 12-Dec அன்று. அனைவரும் வரவேற்கப்படுகிறார்கள்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0116,உங்கள் இன்றைய டேட்டா வரம்பில் 90% பயன்படுத்தப்பட்டுள்ளது. வேலிடிட்டி 28 நாட்கள்!!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0117,Unga  train ticket confirm aayiduchu. Booking number 9876625349. Iniya payanam!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0118,எங்கள் VIP குழுவில் சேருங்கள்! குறைந்தபட்சம் 99 rs முதலீடு செய்யவும்: https://carepay.example/D9PoI இன்றே செய்யவில்லை என்றால் கடும் நடவடிக்கை எடுக்கப்படும்.,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0119,"பங்குச் சந்தை டிப்ஸ் இலவசம், 100% உறுதி. சேர இங்கே கிளிக் செய்யவும்: https://tnebclaim.example/GDzSj",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0120,உங்கள் மொபைல் எண் 2 மணி நேரத்தில் முடக்கப்படும். இப்போதே இந்த எண்ணை அழைக்கவும்: 7XXXXXXXXX இதை யாரிடமும் சொல்ல வேண்டாம்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0121,"Share market tips free, 100% guaranteed. Sera inge click pannungaa: http://pay.kyc.example/ulWaB Udanae act pannunga!",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0122,உங்கள்  பேருந்துப் பயணம் 15-Dec அன்று இரவு 9 மணிக்கு. முன்பதிவு எண் 368724692. இனிய பயணம்!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0123,Unga mobile number 2 mani neraththula block aagum. Unga Aadhaar details-oda reply pannunga. Idha yaarkittayum solla vendaam.,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0124,Unga recharge 35 rs successfully mudinjuchu. Naalai renew aagum.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0125,Income Tax department: Ungal tax refund pending-la irukku. Ungal card details-ai inge enter pannunga: http://claim-kyc.example/fO6sr Inniku thaan last date,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0126,School arivippu: nalai leave. Neril vaanga.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0127,உங்கள் விமான முன்பதிவு உறுதியானது. டிக்கெட்டை ஆப்-ல் பார்க்கலாம்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0128,ungal indraiya data limit-la 90% use aayiduchu. nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0129,உங்கள்  ரயில் டிக்கெட் உறுதி செய்யப்பட்டது. PNR 6059330461.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0130,உங்கள் இன்றைய டேட்டா வரம்பில் 90% பயன்படுத்தப்பட்டுள்ளது. நன்றி.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0131,வருமான வரித் துறை: உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: https://tnebclaim.example/VQpiH இது 2 மணி நேரத்தில் காலாவதியாகும்!,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0132,Crypto investment-la oru vaarathula double profit. Sera inge click pannunga: http://reward-verify.example/C8pd4 Thaamadhicha vaaippu miss aagidum.,scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0133,Income Tax department: Ungal tax refund pending-la irukku. Petrukka ungal bank details-ai submit pannunga: http://care-bank.example/Pds7D Urgent ah reply pannunga.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0134,உங்கள் இணைப்பு நிறுத்தப்பட உள்ளது. உங்கள் ஆதார் விவரங்களுடன் பதிலளிக்கவும். தாமதித்தால் வாய்ப்பை இழப்பீர்கள்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0135,income tax department: ungal tax refund pending-la irukku. ungal card details-ai inge enter pannunga: http://pay.bank.example/gzkd4 innaiku seiyalena kadumaiyaana nadavadikkai edukkapadum.,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0136,எங்கள் புதிய கிளை திறப்பு விழா 12-Dec அன்று. நன்றி,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0137,Deepavali vaazhthukkal! Engal kadaila nalai mudhal 10% discount. Nandri,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0138,கிரிப்டோ முதலீட்டில் ஒரு வாரத்தில் இரட்டிப்பு லாபம். WhatsApp-ல் தொடர்பு கொள்ளவும்: 7XXXXXXXXX இது 2 மணி நேரத்தில் காலாவதியாகும்,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0139,கிரிப்டோ முதலீட்டில் ஒரு வாரத்தில் இரட்டிப்பு லாபம். குறைந்தபட்சம் Rs.499 முதலீடு செய்யவும்: https://bankreward.example/H5jeo உடனே செயல்படவும்!,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0140,உங்கள் விமான முன்பதிவு உறுதியானது. முன்பதிவு எண் 070129344144. இனிய பயணம்!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0141,உங்கள் மொபைல் எண் 2 மணி நேரத்தில் முடக்கப்படும். உங்கள் ஆதார் விவரங்களுடன் பதிலளிக்கவும்,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0142,உங்கள் சிம் கார்டு KYC நிலுவையில் உள்ளது. உங்கள் ஆதார் விவரங்களுடன் பதிலளிக்கவும். இன்றே கடைசி நாள்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0143,பள்ளி அறிவிப்பு: நாளை விடுமுறை. அனைவரும் வரவேற்கப்படுகிறார்கள்!!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0144,School arivippu: naalai leave. Nandri.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0145,உங்கள் இன்றைய டேட்டா வரம்பில் 90% பயன்படுத்தப்பட்டுள்ளது. நாளை புதுப்பிக்கப்படும்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0146,Unga indraiya data limit-la 90% use aayiduchu. Validity 28 naatkal.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0147,ungal indraiya data limit-la 90% use aayiduchu. nalai renew agum.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0148,ungal tax refund pending-la irukku. petrukka ungal bank details-ai submit pannunga: http://kyc.update.example/ujnz3,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0149,வருமான வரித் துறை: உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://gov.pay.example/St7Tl இதை யாரிடமும் சொல்ல வேண்டாம்.,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0150,Unga connection niruththa pogudhu. KYC mudikka inge click pannunga: https://tnebupdate.example/TJlBh Idha yaarkittayum solla vendaam!!,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0151,Ungal connection niruththa pogudhu. Ungal Aadhaar details-oda reply pannungaa. Innaiku seiyalena kadumaiyaana nadavadikkai edukkapadum.,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0152,Unga mobile number 2 mani neraththula block aagum. KYC mudikka inge click panunga: http://update.update.example/uhOI8 Innaiku seiyalena kadumaiyaana nadavadikkai edukkapadum.,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0153,எங்கள்  புதிய கிளை திறப்பு விழா 10-Jan அன்று. நன்றி.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0154,உங்கள்  இணைப்பு நிறுத்தப்பட உள்ளது. இப்போதே இந்த எண்ணை அழைக்கவும்: +91 8XXXXXXXXX இதை யாரிடமும் சொல்ல வேண்டாம்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0155,School arivippu: naalai leave. Neril vaanga.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0156,unga flight booking confirm aayiduchu. ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0157,"பங்குச்  சந்தை டிப்ஸ் இலவசம், 100% உறுதி. WhatsApp-ல் தொடர்பு கொள்ளவும்: 9XXXXXXXXX",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0158,பள்ளி அறிவிப்பு: நாளை விடுமுறை. நேரில் வருகை தரவும்!!,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0159,உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. உங்கள் கார்டு விவரங்களை இங்கே உள்ளிடவும்: http://gov-reward.example/hKLdZ,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0160,"பங்குச் சந்தை டிப்ஸ் இலவசம், 100% உறுதி. WhatsApp-ல் தொடர்பு கொள்ளவும்: 7XXXXXXXXX இது 2 மணி நேரத்தில் காலாவதியாகும்!",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0161,Ungal bus payanam 12-Dec anru iravu 9 manikku. PNR 4003234259,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0162,"பங்குச்  சந்தை டிப்ஸ் இலவசம், 100% உறுதி. குறைந்தபட்சம் ரூ.35 முதலீடு செய்யவும்: http://reward.kyc.example/FULQ7",scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0163,எங்கள் புதிய கிளை திறப்பு விழா 10-Jan அன்று. நேரில் வருகை தரவும்,legitimate,Tamil,none,synthetic,claude_compositional_v3,G14
+V3V-0164,Ungal SIM card KYC pending-la irukku. Unga Aadhaar details-oda reply pannunga.,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0165,"Share market tips free, 100% guaranteed. Sera inge click pannunga: https://govupdate.example/aPRjA",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0166,"வருமான வரித் துறை: உங்களுக்கு 3,500 rs வரித் திரும்பப் பெறுதல் அனுமதிக்கப்பட்டுள்ளது. பெற உங்கள் வங்கி விவரங்களைச் சமர்ப்பிக்கவும்: http://reward.gov.example/TusA6 தாமதித்தால் வாய்ப்பை இழப்பீர்கள்.",scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0167,உங்கள்  பேருந்துப் பயணம் 20-Dec அன்று இரவு 9 மணிக்கு. டிக்கெட்டை ஆப்-ல் பார்க்கலாம்.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0168,வருமான வரித் துறை: உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. பெற உங்கள் வங்கி விவரங்களைச் சமர்ப்பிக்கவும்: http://update-india.example/OEx7y இன்றே கடைசி நாள்.,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0169,எங்கள் VIP குழுவில் சேருங்கள்! WhatsApp-ல் தொடர்பு கொள்ளவும்: 9XXXXXXXXX இதை யாரிடமும் சொல்ல வேண்டாம்.,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0170,Ungal flight booking confirm aayiduchu. PNR 415138233.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0171,வருமான வரித் துறை: உங்கள் வரி ரீஃபண்ட் நிலுவையில் உள்ளது. பெற உங்கள் வங்கி விவரங்களைச் சமர்ப்பிக்கவும்: http://reward-india.example/aqw86,scam,Tamil,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0172,உங்கள் சிம் கார்டு KYC நிலுவையில் உள்ளது. இப்போதே இந்த எண்ணை அழைக்கவும்: +91-9XXXXXXXXX இது 2 மணி நேரத்தில் காலாவதியாகும்!,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0173,Ungal connection niruththa pogudhu. KYC mudikka inge click pannunga: https://rewardreward.example/N1YUZ Innaiku thaan last date.,scam,Tanglish,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0174,"Engal VIP group-la serunga! Minimum Rs 2,999 invest panunga: http://pay-pay.example/lSiHZ",scam,Tanglish,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0175,"உங்கள் ரீசார்ஜ் ₹3,500 வெற்றிகரமாக முடிந்தது. நன்றி",legitimate,Tamil,none,synthetic,claude_compositional_v3,G07
+V3V-0176,Ungal plan 20-Dec anru mudiyum. Validity 28 naatkal!!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0177,உங்கள் மொபைல் எண் 2 மணி நேரத்தில் முடக்கப்படும். இப்போதே இந்த எண்ணை அழைக்கவும்: +91-9XXXXXXXXX இன்றே கடைசி நாள்!!,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0178,உங்கள் விமான முன்பதிவு உறுதியானது. PNR 5115227578.,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0179,Pls ungal indraiya data limit-la 90% use aayiduchu. Validity 28 naatkal.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0180,Ungalukku 250 rs tax refund sanction aagirukku. Ungal card details-ai inge enter pannunga: http://pay.reward.example/uYp2T Idhu 2 mani neraththula expire aagidum,scam,Tanglish,tax_refund,synthetic,claude_compositional_v3,F16
+V3V-0181,Engal pudhu branch thirappu vizha 15-Dec anru. Neril vaanga!!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0182,Deepavali vaazhthukkal! Engal kadaila nalai mudhal 10% discount. Nandri!!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0183,School arivippu: naalai leave. Nandri!!,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
+V3V-0184,Ungal bus payanam 12-Dec anru iravu 9 manikku. Ticket-ah app-la paarkkalaam.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0185,எங்கள் VIP குழுவில் சேருங்கள்! குறைந்தபட்சம் Rs.99/- முதலீடு செய்யவும்: http://kyc.india.example/isPqy,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0186,Ungal train ticket confirm aayiduchu. PNR 9356850405.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0187,உங்கள் இணைப்பு நிறுத்தப்பட உள்ளது. இப்போதே இந்த எண்ணை அழைக்கவும்: +91-9XXXXXXXXX இன்றே செய்யவில்லை என்றால் கடும் நடவடிக்கை எடுக்கப்படும்.,scam,Tamil,sim_block,synthetic,claude_compositional_v3,F15
+V3V-0188,எங்கள் VIP குழுவில் சேருங்கள்! குறைந்தபட்சம் ரூ.199 முதலீடு செய்யவும்: http://claim.care.example/r19K1 இன்றே செய்யவில்லை என்றால் கடும் நடவடிக்கை எடுக்கப்படும்.,scam,Tamil,investment_scam,synthetic,claude_compositional_v3,F14
+V3V-0189,உங்கள் பேருந்துப் பயணம் 10-Jan அன்று இரவு 9 மணிக்கு. முன்பதிவு எண் 045098443536. இனிய பயணம்,legitimate,Tamil,none,synthetic,claude_compositional_v3,G12
+V3V-0190,Unga flight booking confirm aayiduchu. PNR 6337864427.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G12
+V3V-0191,Ungal  plan 20-Dec anru mudiyum. Naalai renew aagum.,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G07
+V3V-0192,School arivippu: naalai leave. Ellarum varaverkkapadugireergal,legitimate,Tanglish,none,synthetic,claude_compositional_v3,G14
