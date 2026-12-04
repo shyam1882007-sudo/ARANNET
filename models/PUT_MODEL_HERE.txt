@@ -1,0 +1,1 @@
+Put arannet_model_v3.joblib in this folder (downloaded from Colab).
