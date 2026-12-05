@@ -22,7 +22,7 @@ File	Messages	Purpose
 `data/splits/train_extra.csv`	214	Extra legitimate look-alikes (UPI, KYC, refunds) added to training after error analysis
 `data/splits/train_v3.csv`	1,200	Varied wording across 25 scenario families
 `data/splits/val_v3.csv`	192	Validation from 6 families the model never trains on
-`my_real_test.csv` (30 messages)	30	Self-written real-style test, never used for training
+`, and change that cell to data/real_test/my_real_test.csv`` (30 messages)	30	Self-written real-style test, never used for training
 Messages from the same scenario share a `variant_group_id` and always stay in the same split, so near-copies never appear in both training and testing.
 An English SMS spam dataset (Kaggle) was downloaded for exploration, but its license is unknown, so it is not included and was not used for the final model.
 See `data/DATA_CARD.md` and `docs/` for columns, labeling rules and sources.
